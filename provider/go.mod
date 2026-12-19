@@ -3,8 +3,8 @@ module github.com/cloudy-sky-software/pulumi-render/provider
 go 1.27
 
 require (
-	github.com/cloudy-sky-software/pulschema v0.0.0-20261216193847-915ee4600350
-	github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261216212514-46a0893733ae
+	github.com/cloudy-sky-software/pulschema v0.0.0-20261219020511-176c940b3b00
+	github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261219165619-15a89d8fee8b
 	github.com/getkin/kin-openapi v0.154.0
 	github.com/pkg/errors v0.9.1
 	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.0

@@ -25,15 +25,22 @@ namespace CloudySkySoftware.Pulumi.Render.Services.Outputs
         /// Query params for the delete operation.
         /// </summary>
         public readonly Outputs.HeaderDeleteQueryParams? Delete;
+        /// <summary>
+        /// Query params for the put operation.
+        /// </summary>
+        public readonly Outputs.HeaderPutQueryParams? Put;
 
         [OutputConstructor]
         private HeaderQueryParams(
             Outputs.HeaderCreateQueryParams? create,
 
-            Outputs.HeaderDeleteQueryParams? delete)
+            Outputs.HeaderDeleteQueryParams? delete,
+
+            Outputs.HeaderPutQueryParams? put)
         {
             Create = create;
             Delete = delete;
+            Put = put;
         }
     }
 }

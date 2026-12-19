@@ -8730,6 +8730,19 @@
                 "value"
             ]
         },
+        "render:services:HeaderPutQueryParams": {
+            "description": "Query params for the API request.",
+            "properties": {
+                "additionalParams": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    },
+                    "description": "Additional query params to send with the request that are not defined in the API spec."
+                }
+            },
+            "type": "object"
+        },
         "render:services:HeaderQueryParams": {
             "description": "Query params for each of the operations of the resource.",
             "properties": {
@@ -8740,6 +8753,10 @@
                 "delete": {
                     "$ref": "#/types/render:services:HeaderDeleteQueryParams",
                     "description": "Query params for the delete operation."
+                },
+                "put": {
+                    "$ref": "#/types/render:services:HeaderPutQueryParams",
+                    "description": "Query params for the put operation."
                 }
             },
             "type": "object"
@@ -10531,6 +10548,19 @@
             },
             "type": "object"
         },
+        "render:services:RoutePutQueryParams": {
+            "description": "Query params for the API request.",
+            "properties": {
+                "additionalParams": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    },
+                    "description": "Additional query params to send with the request that are not defined in the API spec."
+                }
+            },
+            "type": "object"
+        },
         "render:services:RouteQueryParams": {
             "description": "Query params for each of the operations of the resource.",
             "properties": {
@@ -10541,6 +10571,10 @@
                 "delete": {
                     "$ref": "#/types/render:services:RouteDeleteQueryParams",
                     "description": "Query params for the delete operation."
+                },
+                "put": {
+                    "$ref": "#/types/render:services:RoutePutQueryParams",
+                    "description": "Query params for the put operation."
                 },
                 "update": {
                     "$ref": "#/types/render:services:RouteUpdateQueryParams",

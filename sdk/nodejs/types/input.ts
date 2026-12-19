@@ -3460,6 +3460,16 @@ export namespace services {
     }
 
     /**
+     * Query params for the API request.
+     */
+    export interface HeaderPutQueryParamsArgs {
+        /**
+         * Additional query params to send with the request that are not defined in the API spec.
+         */
+        additionalParams?: pulumi.Input<{[key: string]: pulumi.Input<string>} | undefined>;
+    }
+
+    /**
      * Query params for each of the operations of the resource.
      */
     export interface HeaderQueryParamsArgs {
@@ -3471,6 +3481,10 @@ export namespace services {
          * Query params for the delete operation.
          */
         delete?: pulumi.Input<inputs.services.HeaderDeleteQueryParamsArgs | undefined>;
+        /**
+         * Query params for the put operation.
+         */
+        put?: pulumi.Input<inputs.services.HeaderPutQueryParamsArgs | undefined>;
     }
 
     export interface ImageArgs {
@@ -4543,6 +4557,16 @@ export namespace services {
     }
 
     /**
+     * Query params for the API request.
+     */
+    export interface RoutePutQueryParamsArgs {
+        /**
+         * Additional query params to send with the request that are not defined in the API spec.
+         */
+        additionalParams?: pulumi.Input<{[key: string]: pulumi.Input<string>} | undefined>;
+    }
+
+    /**
      * Query params for each of the operations of the resource.
      */
     export interface RouteQueryParamsArgs {
@@ -4554,6 +4578,10 @@ export namespace services {
          * Query params for the delete operation.
          */
         delete?: pulumi.Input<inputs.services.RouteDeleteQueryParamsArgs | undefined>;
+        /**
+         * Query params for the put operation.
+         */
+        put?: pulumi.Input<inputs.services.RoutePutQueryParamsArgs | undefined>;
         /**
          * Query params for the update operation.
          */

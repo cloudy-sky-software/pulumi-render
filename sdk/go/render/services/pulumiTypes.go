@@ -9874,12 +9874,154 @@ func (o HeaderInputTypeArrayOutput) Index(i pulumi.IntInput) HeaderInputTypeOutp
 	}).(HeaderInputTypeOutput)
 }
 
+// Query params for the API request.
+type HeaderPutQueryParams struct {
+	// Additional query params to send with the request that are not defined in the API spec.
+	AdditionalParams map[string]string `pulumi:"additionalParams"`
+}
+
+// HeaderPutQueryParamsInput is an input type that accepts HeaderPutQueryParamsArgs and HeaderPutQueryParamsOutput values.
+// You can construct a concrete instance of `HeaderPutQueryParamsInput` via:
+//
+//	HeaderPutQueryParamsArgs{...}
+type HeaderPutQueryParamsInput interface {
+	pulumi.Input
+
+	ToHeaderPutQueryParamsOutput() HeaderPutQueryParamsOutput
+	ToHeaderPutQueryParamsOutputWithContext(context.Context) HeaderPutQueryParamsOutput
+}
+
+// Query params for the API request.
+type HeaderPutQueryParamsArgs struct {
+	// Additional query params to send with the request that are not defined in the API spec.
+	AdditionalParams pulumi.StringMapInput `pulumi:"additionalParams"`
+}
+
+func (HeaderPutQueryParamsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*HeaderPutQueryParams)(nil)).Elem()
+}
+
+func (i HeaderPutQueryParamsArgs) ToHeaderPutQueryParamsOutput() HeaderPutQueryParamsOutput {
+	return i.ToHeaderPutQueryParamsOutputWithContext(context.Background())
+}
+
+func (i HeaderPutQueryParamsArgs) ToHeaderPutQueryParamsOutputWithContext(ctx context.Context) HeaderPutQueryParamsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(HeaderPutQueryParamsOutput)
+}
+
+func (i HeaderPutQueryParamsArgs) ToHeaderPutQueryParamsPtrOutput() HeaderPutQueryParamsPtrOutput {
+	return i.ToHeaderPutQueryParamsPtrOutputWithContext(context.Background())
+}
+
+func (i HeaderPutQueryParamsArgs) ToHeaderPutQueryParamsPtrOutputWithContext(ctx context.Context) HeaderPutQueryParamsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(HeaderPutQueryParamsOutput).ToHeaderPutQueryParamsPtrOutputWithContext(ctx)
+}
+
+// HeaderPutQueryParamsPtrInput is an input type that accepts HeaderPutQueryParamsArgs, HeaderPutQueryParamsPtr and HeaderPutQueryParamsPtrOutput values.
+// You can construct a concrete instance of `HeaderPutQueryParamsPtrInput` via:
+//
+//	        HeaderPutQueryParamsArgs{...}
+//
+//	or:
+//
+//	        nil
+type HeaderPutQueryParamsPtrInput interface {
+	pulumi.Input
+
+	ToHeaderPutQueryParamsPtrOutput() HeaderPutQueryParamsPtrOutput
+	ToHeaderPutQueryParamsPtrOutputWithContext(context.Context) HeaderPutQueryParamsPtrOutput
+}
+
+type headerPutQueryParamsPtrType HeaderPutQueryParamsArgs
+
+func HeaderPutQueryParamsPtr(v *HeaderPutQueryParamsArgs) HeaderPutQueryParamsPtrInput {
+	return (*headerPutQueryParamsPtrType)(v)
+}
+
+func (*headerPutQueryParamsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**HeaderPutQueryParams)(nil)).Elem()
+}
+
+func (i *headerPutQueryParamsPtrType) ToHeaderPutQueryParamsPtrOutput() HeaderPutQueryParamsPtrOutput {
+	return i.ToHeaderPutQueryParamsPtrOutputWithContext(context.Background())
+}
+
+func (i *headerPutQueryParamsPtrType) ToHeaderPutQueryParamsPtrOutputWithContext(ctx context.Context) HeaderPutQueryParamsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(HeaderPutQueryParamsPtrOutput)
+}
+
+// Query params for the API request.
+type HeaderPutQueryParamsOutput struct{ *pulumi.OutputState }
+
+func (HeaderPutQueryParamsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*HeaderPutQueryParams)(nil)).Elem()
+}
+
+func (o HeaderPutQueryParamsOutput) ToHeaderPutQueryParamsOutput() HeaderPutQueryParamsOutput {
+	return o
+}
+
+func (o HeaderPutQueryParamsOutput) ToHeaderPutQueryParamsOutputWithContext(ctx context.Context) HeaderPutQueryParamsOutput {
+	return o
+}
+
+func (o HeaderPutQueryParamsOutput) ToHeaderPutQueryParamsPtrOutput() HeaderPutQueryParamsPtrOutput {
+	return o.ToHeaderPutQueryParamsPtrOutputWithContext(context.Background())
+}
+
+func (o HeaderPutQueryParamsOutput) ToHeaderPutQueryParamsPtrOutputWithContext(ctx context.Context) HeaderPutQueryParamsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v HeaderPutQueryParams) *HeaderPutQueryParams {
+		return &v
+	}).(HeaderPutQueryParamsPtrOutput)
+}
+
+// Additional query params to send with the request that are not defined in the API spec.
+func (o HeaderPutQueryParamsOutput) AdditionalParams() pulumi.StringMapOutput {
+	return o.ApplyT(func(v HeaderPutQueryParams) map[string]string { return v.AdditionalParams }).(pulumi.StringMapOutput)
+}
+
+type HeaderPutQueryParamsPtrOutput struct{ *pulumi.OutputState }
+
+func (HeaderPutQueryParamsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**HeaderPutQueryParams)(nil)).Elem()
+}
+
+func (o HeaderPutQueryParamsPtrOutput) ToHeaderPutQueryParamsPtrOutput() HeaderPutQueryParamsPtrOutput {
+	return o
+}
+
+func (o HeaderPutQueryParamsPtrOutput) ToHeaderPutQueryParamsPtrOutputWithContext(ctx context.Context) HeaderPutQueryParamsPtrOutput {
+	return o
+}
+
+func (o HeaderPutQueryParamsPtrOutput) Elem() HeaderPutQueryParamsOutput {
+	return o.ApplyT(func(v *HeaderPutQueryParams) HeaderPutQueryParams {
+		if v != nil {
+			return *v
+		}
+		var ret HeaderPutQueryParams
+		return ret
+	}).(HeaderPutQueryParamsOutput)
+}
+
+// Additional query params to send with the request that are not defined in the API spec.
+func (o HeaderPutQueryParamsPtrOutput) AdditionalParams() pulumi.StringMapOutput {
+	return o.ApplyT(func(v *HeaderPutQueryParams) map[string]string {
+		if v == nil {
+			return nil
+		}
+		return v.AdditionalParams
+	}).(pulumi.StringMapOutput)
+}
+
 // Query params for each of the operations of the resource.
 type HeaderQueryParams struct {
 	// Query params for the create operation.
 	Create *HeaderCreateQueryParams `pulumi:"create"`
 	// Query params for the delete operation.
 	Delete *HeaderDeleteQueryParams `pulumi:"delete"`
+	// Query params for the put operation.
+	Put *HeaderPutQueryParams `pulumi:"put"`
 }
 
 // HeaderQueryParamsInput is an input type that accepts HeaderQueryParamsArgs and HeaderQueryParamsOutput values.
@@ -9899,6 +10041,8 @@ type HeaderQueryParamsArgs struct {
 	Create HeaderCreateQueryParamsPtrInput `pulumi:"create"`
 	// Query params for the delete operation.
 	Delete HeaderDeleteQueryParamsPtrInput `pulumi:"delete"`
+	// Query params for the put operation.
+	Put HeaderPutQueryParamsPtrInput `pulumi:"put"`
 }
 
 func (HeaderQueryParamsArgs) ElementType() reflect.Type {
@@ -9989,6 +10133,11 @@ func (o HeaderQueryParamsOutput) Delete() HeaderDeleteQueryParamsPtrOutput {
 	return o.ApplyT(func(v HeaderQueryParams) *HeaderDeleteQueryParams { return v.Delete }).(HeaderDeleteQueryParamsPtrOutput)
 }
 
+// Query params for the put operation.
+func (o HeaderQueryParamsOutput) Put() HeaderPutQueryParamsPtrOutput {
+	return o.ApplyT(func(v HeaderQueryParams) *HeaderPutQueryParams { return v.Put }).(HeaderPutQueryParamsPtrOutput)
+}
+
 type HeaderQueryParamsPtrOutput struct{ *pulumi.OutputState }
 
 func (HeaderQueryParamsPtrOutput) ElementType() reflect.Type {
@@ -10031,6 +10180,16 @@ func (o HeaderQueryParamsPtrOutput) Delete() HeaderDeleteQueryParamsPtrOutput {
 		}
 		return v.Delete
 	}).(HeaderDeleteQueryParamsPtrOutput)
+}
+
+// Query params for the put operation.
+func (o HeaderQueryParamsPtrOutput) Put() HeaderPutQueryParamsPtrOutput {
+	return o.ApplyT(func(v *HeaderQueryParams) *HeaderPutQueryParams {
+		if v == nil {
+			return nil
+		}
+		return v.Put
+	}).(HeaderPutQueryParamsPtrOutput)
 }
 
 type HeaderWithCursor struct {
@@ -17228,12 +17387,154 @@ func (o RouteDeleteQueryParamsPtrOutput) AdditionalParams() pulumi.StringMapOutp
 	}).(pulumi.StringMapOutput)
 }
 
+// Query params for the API request.
+type RoutePutQueryParams struct {
+	// Additional query params to send with the request that are not defined in the API spec.
+	AdditionalParams map[string]string `pulumi:"additionalParams"`
+}
+
+// RoutePutQueryParamsInput is an input type that accepts RoutePutQueryParamsArgs and RoutePutQueryParamsOutput values.
+// You can construct a concrete instance of `RoutePutQueryParamsInput` via:
+//
+//	RoutePutQueryParamsArgs{...}
+type RoutePutQueryParamsInput interface {
+	pulumi.Input
+
+	ToRoutePutQueryParamsOutput() RoutePutQueryParamsOutput
+	ToRoutePutQueryParamsOutputWithContext(context.Context) RoutePutQueryParamsOutput
+}
+
+// Query params for the API request.
+type RoutePutQueryParamsArgs struct {
+	// Additional query params to send with the request that are not defined in the API spec.
+	AdditionalParams pulumi.StringMapInput `pulumi:"additionalParams"`
+}
+
+func (RoutePutQueryParamsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*RoutePutQueryParams)(nil)).Elem()
+}
+
+func (i RoutePutQueryParamsArgs) ToRoutePutQueryParamsOutput() RoutePutQueryParamsOutput {
+	return i.ToRoutePutQueryParamsOutputWithContext(context.Background())
+}
+
+func (i RoutePutQueryParamsArgs) ToRoutePutQueryParamsOutputWithContext(ctx context.Context) RoutePutQueryParamsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(RoutePutQueryParamsOutput)
+}
+
+func (i RoutePutQueryParamsArgs) ToRoutePutQueryParamsPtrOutput() RoutePutQueryParamsPtrOutput {
+	return i.ToRoutePutQueryParamsPtrOutputWithContext(context.Background())
+}
+
+func (i RoutePutQueryParamsArgs) ToRoutePutQueryParamsPtrOutputWithContext(ctx context.Context) RoutePutQueryParamsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(RoutePutQueryParamsOutput).ToRoutePutQueryParamsPtrOutputWithContext(ctx)
+}
+
+// RoutePutQueryParamsPtrInput is an input type that accepts RoutePutQueryParamsArgs, RoutePutQueryParamsPtr and RoutePutQueryParamsPtrOutput values.
+// You can construct a concrete instance of `RoutePutQueryParamsPtrInput` via:
+//
+//	        RoutePutQueryParamsArgs{...}
+//
+//	or:
+//
+//	        nil
+type RoutePutQueryParamsPtrInput interface {
+	pulumi.Input
+
+	ToRoutePutQueryParamsPtrOutput() RoutePutQueryParamsPtrOutput
+	ToRoutePutQueryParamsPtrOutputWithContext(context.Context) RoutePutQueryParamsPtrOutput
+}
+
+type routePutQueryParamsPtrType RoutePutQueryParamsArgs
+
+func RoutePutQueryParamsPtr(v *RoutePutQueryParamsArgs) RoutePutQueryParamsPtrInput {
+	return (*routePutQueryParamsPtrType)(v)
+}
+
+func (*routePutQueryParamsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**RoutePutQueryParams)(nil)).Elem()
+}
+
+func (i *routePutQueryParamsPtrType) ToRoutePutQueryParamsPtrOutput() RoutePutQueryParamsPtrOutput {
+	return i.ToRoutePutQueryParamsPtrOutputWithContext(context.Background())
+}
+
+func (i *routePutQueryParamsPtrType) ToRoutePutQueryParamsPtrOutputWithContext(ctx context.Context) RoutePutQueryParamsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(RoutePutQueryParamsPtrOutput)
+}
+
+// Query params for the API request.
+type RoutePutQueryParamsOutput struct{ *pulumi.OutputState }
+
+func (RoutePutQueryParamsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*RoutePutQueryParams)(nil)).Elem()
+}
+
+func (o RoutePutQueryParamsOutput) ToRoutePutQueryParamsOutput() RoutePutQueryParamsOutput {
+	return o
+}
+
+func (o RoutePutQueryParamsOutput) ToRoutePutQueryParamsOutputWithContext(ctx context.Context) RoutePutQueryParamsOutput {
+	return o
+}
+
+func (o RoutePutQueryParamsOutput) ToRoutePutQueryParamsPtrOutput() RoutePutQueryParamsPtrOutput {
+	return o.ToRoutePutQueryParamsPtrOutputWithContext(context.Background())
+}
+
+func (o RoutePutQueryParamsOutput) ToRoutePutQueryParamsPtrOutputWithContext(ctx context.Context) RoutePutQueryParamsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v RoutePutQueryParams) *RoutePutQueryParams {
+		return &v
+	}).(RoutePutQueryParamsPtrOutput)
+}
+
+// Additional query params to send with the request that are not defined in the API spec.
+func (o RoutePutQueryParamsOutput) AdditionalParams() pulumi.StringMapOutput {
+	return o.ApplyT(func(v RoutePutQueryParams) map[string]string { return v.AdditionalParams }).(pulumi.StringMapOutput)
+}
+
+type RoutePutQueryParamsPtrOutput struct{ *pulumi.OutputState }
+
+func (RoutePutQueryParamsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**RoutePutQueryParams)(nil)).Elem()
+}
+
+func (o RoutePutQueryParamsPtrOutput) ToRoutePutQueryParamsPtrOutput() RoutePutQueryParamsPtrOutput {
+	return o
+}
+
+func (o RoutePutQueryParamsPtrOutput) ToRoutePutQueryParamsPtrOutputWithContext(ctx context.Context) RoutePutQueryParamsPtrOutput {
+	return o
+}
+
+func (o RoutePutQueryParamsPtrOutput) Elem() RoutePutQueryParamsOutput {
+	return o.ApplyT(func(v *RoutePutQueryParams) RoutePutQueryParams {
+		if v != nil {
+			return *v
+		}
+		var ret RoutePutQueryParams
+		return ret
+	}).(RoutePutQueryParamsOutput)
+}
+
+// Additional query params to send with the request that are not defined in the API spec.
+func (o RoutePutQueryParamsPtrOutput) AdditionalParams() pulumi.StringMapOutput {
+	return o.ApplyT(func(v *RoutePutQueryParams) map[string]string {
+		if v == nil {
+			return nil
+		}
+		return v.AdditionalParams
+	}).(pulumi.StringMapOutput)
+}
+
 // Query params for each of the operations of the resource.
 type RouteQueryParams struct {
 	// Query params for the create operation.
 	Create *RouteCreateQueryParams `pulumi:"create"`
 	// Query params for the delete operation.
 	Delete *RouteDeleteQueryParams `pulumi:"delete"`
+	// Query params for the put operation.
+	Put *RoutePutQueryParams `pulumi:"put"`
 	// Query params for the update operation.
 	Update *RouteUpdateQueryParams `pulumi:"update"`
 }
@@ -17255,6 +17556,8 @@ type RouteQueryParamsArgs struct {
 	Create RouteCreateQueryParamsPtrInput `pulumi:"create"`
 	// Query params for the delete operation.
 	Delete RouteDeleteQueryParamsPtrInput `pulumi:"delete"`
+	// Query params for the put operation.
+	Put RoutePutQueryParamsPtrInput `pulumi:"put"`
 	// Query params for the update operation.
 	Update RouteUpdateQueryParamsPtrInput `pulumi:"update"`
 }
@@ -17347,6 +17650,11 @@ func (o RouteQueryParamsOutput) Delete() RouteDeleteQueryParamsPtrOutput {
 	return o.ApplyT(func(v RouteQueryParams) *RouteDeleteQueryParams { return v.Delete }).(RouteDeleteQueryParamsPtrOutput)
 }
 
+// Query params for the put operation.
+func (o RouteQueryParamsOutput) Put() RoutePutQueryParamsPtrOutput {
+	return o.ApplyT(func(v RouteQueryParams) *RoutePutQueryParams { return v.Put }).(RoutePutQueryParamsPtrOutput)
+}
+
 // Query params for the update operation.
 func (o RouteQueryParamsOutput) Update() RouteUpdateQueryParamsPtrOutput {
 	return o.ApplyT(func(v RouteQueryParams) *RouteUpdateQueryParams { return v.Update }).(RouteUpdateQueryParamsPtrOutput)
@@ -17394,6 +17702,16 @@ func (o RouteQueryParamsPtrOutput) Delete() RouteDeleteQueryParamsPtrOutput {
 		}
 		return v.Delete
 	}).(RouteDeleteQueryParamsPtrOutput)
+}
+
+// Query params for the put operation.
+func (o RouteQueryParamsPtrOutput) Put() RoutePutQueryParamsPtrOutput {
+	return o.ApplyT(func(v *RouteQueryParams) *RoutePutQueryParams {
+		if v == nil {
+			return nil
+		}
+		return v.Put
+	}).(RoutePutQueryParamsPtrOutput)
 }
 
 // Query params for the update operation.
@@ -24466,6 +24784,8 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*HeaderDeleteQueryParamsPtrInput)(nil)).Elem(), HeaderDeleteQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*HeaderInputTypeInput)(nil)).Elem(), HeaderInputTypeArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*HeaderInputTypeArrayInput)(nil)).Elem(), HeaderInputTypeArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*HeaderPutQueryParamsInput)(nil)).Elem(), HeaderPutQueryParamsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*HeaderPutQueryParamsPtrInput)(nil)).Elem(), HeaderPutQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*HeaderQueryParamsInput)(nil)).Elem(), HeaderQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*HeaderQueryParamsPtrInput)(nil)).Elem(), HeaderQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ImageInput)(nil)).Elem(), ImageArgs{})
@@ -24534,6 +24854,8 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*RouteCreateQueryParamsPtrInput)(nil)).Elem(), RouteCreateQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*RouteDeleteQueryParamsInput)(nil)).Elem(), RouteDeleteQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*RouteDeleteQueryParamsPtrInput)(nil)).Elem(), RouteDeleteQueryParamsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*RoutePutQueryParamsInput)(nil)).Elem(), RoutePutQueryParamsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*RoutePutQueryParamsPtrInput)(nil)).Elem(), RoutePutQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*RouteQueryParamsInput)(nil)).Elem(), RouteQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*RouteQueryParamsPtrInput)(nil)).Elem(), RouteQueryParamsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*RouteUpdateQueryParamsInput)(nil)).Elem(), RouteUpdateQueryParamsArgs{})
@@ -24730,6 +25052,8 @@ func init() {
 	pulumi.RegisterOutputType(HeaderDeleteQueryParamsPtrOutput{})
 	pulumi.RegisterOutputType(HeaderInputTypeOutput{})
 	pulumi.RegisterOutputType(HeaderInputTypeArrayOutput{})
+	pulumi.RegisterOutputType(HeaderPutQueryParamsOutput{})
+	pulumi.RegisterOutputType(HeaderPutQueryParamsPtrOutput{})
 	pulumi.RegisterOutputType(HeaderQueryParamsOutput{})
 	pulumi.RegisterOutputType(HeaderQueryParamsPtrOutput{})
 	pulumi.RegisterOutputType(HeaderWithCursorOutput{})
@@ -24815,6 +25139,8 @@ func init() {
 	pulumi.RegisterOutputType(RouteCreateQueryParamsPtrOutput{})
 	pulumi.RegisterOutputType(RouteDeleteQueryParamsOutput{})
 	pulumi.RegisterOutputType(RouteDeleteQueryParamsPtrOutput{})
+	pulumi.RegisterOutputType(RoutePutQueryParamsOutput{})
+	pulumi.RegisterOutputType(RoutePutQueryParamsPtrOutput{})
 	pulumi.RegisterOutputType(RouteQueryParamsOutput{})
 	pulumi.RegisterOutputType(RouteQueryParamsPtrOutput{})
 	pulumi.RegisterOutputType(RouteUpdateQueryParamsOutput{})

@@ -72,6 +72,7 @@ __all__ = [
     'Header',
     'HeaderCreateQueryParams',
     'HeaderDeleteQueryParams',
+    'HeaderPutQueryParams',
     'HeaderQueryParams',
     'HeaderWithCursor',
     'Image',
@@ -105,6 +106,7 @@ __all__ = [
     'Route',
     'RouteCreateQueryParams',
     'RouteDeleteQueryParams',
+    'RoutePutQueryParams',
     'RouteQueryParams',
     'RouteUpdateQueryParams',
     'RouteWithCursor',
@@ -2802,23 +2804,68 @@ class HeaderDeleteQueryParams(dict):
 
 
 @pulumi.output_type
+class HeaderPutQueryParams(dict):
+    """
+    Query params for the API request.
+    """
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "additionalParams":
+            suggest = "additional_params"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in HeaderPutQueryParams. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        HeaderPutQueryParams.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        HeaderPutQueryParams.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+        """
+        Query params for the API request.
+
+        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        """
+        if additional_params is not None:
+            pulumi.set(__self__, "additional_params", additional_params)
+
+    @_builtins.property
+    @pulumi.getter(name="additionalParams")
+    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        Additional query params to send with the request that are not defined in the API spec.
+        """
+        return pulumi.get(self, "additional_params")
+
+
+@pulumi.output_type
 class HeaderQueryParams(dict):
     """
     Query params for each of the operations of the resource.
     """
     def __init__(__self__, *,
                  create: Optional['outputs.HeaderCreateQueryParams'] = None,
-                 delete: Optional['outputs.HeaderDeleteQueryParams'] = None):
+                 delete: Optional['outputs.HeaderDeleteQueryParams'] = None,
+                 put: Optional['outputs.HeaderPutQueryParams'] = None):
         """
         Query params for each of the operations of the resource.
 
         :param 'HeaderCreateQueryParams' create: Query params for the create operation.
         :param 'HeaderDeleteQueryParams' delete: Query params for the delete operation.
+        :param 'HeaderPutQueryParams' put: Query params for the put operation.
         """
         if create is not None:
             pulumi.set(__self__, "create", create)
         if delete is not None:
             pulumi.set(__self__, "delete", delete)
+        if put is not None:
+            pulumi.set(__self__, "put", put)
 
     @_builtins.property
     @pulumi.getter
@@ -2835,6 +2882,14 @@ class HeaderQueryParams(dict):
         Query params for the delete operation.
         """
         return pulumi.get(self, "delete")
+
+    @_builtins.property
+    @pulumi.getter
+    def put(self) -> Optional['outputs.HeaderPutQueryParams']:
+        """
+        Query params for the put operation.
+        """
+        return pulumi.get(self, "put")
 
 
 @pulumi.output_type
@@ -4339,6 +4394,47 @@ class RouteDeleteQueryParams(dict):
 
 
 @pulumi.output_type
+class RoutePutQueryParams(dict):
+    """
+    Query params for the API request.
+    """
+    @staticmethod
+    def __key_warning(key: str):
+        suggest = None
+        if key == "additionalParams":
+            suggest = "additional_params"
+
+        if suggest:
+            pulumi.log.warn(f"Key '{key}' not found in RoutePutQueryParams. Access the value via the '{suggest}' property getter instead.")
+
+    def __getitem__(self, key: str) -> Any:
+        RoutePutQueryParams.__key_warning(key)
+        return super().__getitem__(key)
+
+    def get(self, key: str, default = None) -> Any:
+        RoutePutQueryParams.__key_warning(key)
+        return super().get(key, default)
+
+    def __init__(__self__, *,
+                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+        """
+        Query params for the API request.
+
+        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        """
+        if additional_params is not None:
+            pulumi.set(__self__, "additional_params", additional_params)
+
+    @_builtins.property
+    @pulumi.getter(name="additionalParams")
+    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+        """
+        Additional query params to send with the request that are not defined in the API spec.
+        """
+        return pulumi.get(self, "additional_params")
+
+
+@pulumi.output_type
 class RouteQueryParams(dict):
     """
     Query params for each of the operations of the resource.
@@ -4346,18 +4442,22 @@ class RouteQueryParams(dict):
     def __init__(__self__, *,
                  create: Optional['outputs.RouteCreateQueryParams'] = None,
                  delete: Optional['outputs.RouteDeleteQueryParams'] = None,
+                 put: Optional['outputs.RoutePutQueryParams'] = None,
                  update: Optional['outputs.RouteUpdateQueryParams'] = None):
         """
         Query params for each of the operations of the resource.
 
         :param 'RouteCreateQueryParams' create: Query params for the create operation.
         :param 'RouteDeleteQueryParams' delete: Query params for the delete operation.
+        :param 'RoutePutQueryParams' put: Query params for the put operation.
         :param 'RouteUpdateQueryParams' update: Query params for the update operation.
         """
         if create is not None:
             pulumi.set(__self__, "create", create)
         if delete is not None:
             pulumi.set(__self__, "delete", delete)
+        if put is not None:
+            pulumi.set(__self__, "put", put)
         if update is not None:
             pulumi.set(__self__, "update", update)
 
@@ -4376,6 +4476,14 @@ class RouteQueryParams(dict):
         Query params for the delete operation.
         """
         return pulumi.get(self, "delete")
+
+    @_builtins.property
+    @pulumi.getter
+    def put(self) -> Optional['outputs.RoutePutQueryParams']:
+        """
+        Query params for the put operation.
+        """
+        return pulumi.get(self, "put")
 
     @_builtins.property
     @pulumi.getter

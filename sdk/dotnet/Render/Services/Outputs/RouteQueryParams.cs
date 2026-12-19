@@ -26,6 +26,10 @@ namespace CloudySkySoftware.Pulumi.Render.Services.Outputs
         /// </summary>
         public readonly Outputs.RouteDeleteQueryParams? Delete;
         /// <summary>
+        /// Query params for the put operation.
+        /// </summary>
+        public readonly Outputs.RoutePutQueryParams? Put;
+        /// <summary>
         /// Query params for the update operation.
         /// </summary>
         public readonly Outputs.RouteUpdateQueryParams? Update;
@@ -36,10 +40,13 @@ namespace CloudySkySoftware.Pulumi.Render.Services.Outputs
 
             Outputs.RouteDeleteQueryParams? delete,
 
+            Outputs.RoutePutQueryParams? put,
+
             Outputs.RouteUpdateQueryParams? update)
         {
             Create = create;
             Delete = delete;
+            Put = put;
             Update = update;
         }
     }

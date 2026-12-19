@@ -2225,6 +2225,16 @@ export namespace services {
     }
 
     /**
+     * Query params for the API request.
+     */
+    export interface HeaderPutQueryParams {
+        /**
+         * Additional query params to send with the request that are not defined in the API spec.
+         */
+        additionalParams?: {[key: string]: string};
+    }
+
+    /**
      * Query params for each of the operations of the resource.
      */
     export interface HeaderQueryParams {
@@ -2236,6 +2246,10 @@ export namespace services {
          * Query params for the delete operation.
          */
         delete?: outputs.services.HeaderDeleteQueryParams;
+        /**
+         * Query params for the put operation.
+         */
+        put?: outputs.services.HeaderPutQueryParams;
     }
 
     export interface HeaderWithCursor {
@@ -2656,6 +2670,16 @@ export namespace services {
     }
 
     /**
+     * Query params for the API request.
+     */
+    export interface RoutePutQueryParams {
+        /**
+         * Additional query params to send with the request that are not defined in the API spec.
+         */
+        additionalParams?: {[key: string]: string};
+    }
+
+    /**
      * Query params for each of the operations of the resource.
      */
     export interface RouteQueryParams {
@@ -2667,6 +2691,10 @@ export namespace services {
          * Query params for the delete operation.
          */
         delete?: outputs.services.RouteDeleteQueryParams;
+        /**
+         * Query params for the put operation.
+         */
+        put?: outputs.services.RoutePutQueryParams;
         /**
          * Query params for the update operation.
          */

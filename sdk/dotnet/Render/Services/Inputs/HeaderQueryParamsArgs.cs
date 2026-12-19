@@ -28,6 +28,12 @@ namespace CloudySkySoftware.Pulumi.Render.Services.Inputs
         [Input("delete")]
         public Input<Inputs.HeaderDeleteQueryParamsArgs>? Delete { get; set; }
 
+        /// <summary>
+        /// Query params for the put operation.
+        /// </summary>
+        [Input("put")]
+        public Input<Inputs.HeaderPutQueryParamsArgs>? Put { get; set; }
+
         public HeaderQueryParamsArgs()
         {
         }

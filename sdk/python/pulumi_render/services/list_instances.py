@@ -62,7 +62,7 @@ def list_instances(query_params: Optional[Union['ListInstancesQueryParams', 'Lis
 
     return AwaitableListInstancesResult(
         items=pulumi.get(__ret__, 'items'))
-def list_instances_output(query_params: pulumi.Input[Optional[Optional[Union['ListInstancesQueryParams', 'ListInstancesQueryParamsDict']]]] = None,
+def list_instances_output(query_params: pulumi.Input[Optional[Union['ListInstancesQueryParams', 'ListInstancesQueryParamsDict']]] = None,
                           service_id: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListInstancesResult]:
     """

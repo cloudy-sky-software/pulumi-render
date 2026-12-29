@@ -28,23 +28,23 @@ class GetBandwidthSourceQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    end_time: NotRequired[_builtins.str]
+    end_time: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
     """
-    resource: NotRequired[_builtins.str]
+    resource: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Service ID to query. When multiple service ids are provided, they are ORed together
     """
-    service: NotRequired[_builtins.str]
+    service: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     This parameter is deprecated. Please use `resource` instead
     """
-    start_time: NotRequired[_builtins.str]
+    start_time: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
     """
@@ -52,19 +52,19 @@ class GetBandwidthSourceQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetBandwidthSourceQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 end_time: Optional[_builtins.str] = None,
-                 resource: Optional[_builtins.str] = None,
-                 service: Optional[_builtins.str] = None,
-                 start_time: Optional[_builtins.str] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 end_time: pulumi.Input[Optional[_builtins.str]] = None,
+                 resource: pulumi.Input[Optional[_builtins.str]] = None,
+                 service: pulumi.Input[Optional[_builtins.str]] = None,
+                 start_time: pulumi.Input[Optional[_builtins.str]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str end_time: Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
-        :param _builtins.str resource: Service ID to query. When multiple service ids are provided, they are ORed together
-        :param _builtins.str service: This parameter is deprecated. Please use `resource` instead
-        :param _builtins.str start_time: Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] end_time: Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
+        :param pulumi.Input[_builtins.str] resource: Service ID to query. When multiple service ids are provided, they are ORed together
+        :param pulumi.Input[_builtins.str] service: This parameter is deprecated. Please use `resource` instead
+        :param pulumi.Input[_builtins.str] start_time: Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -79,62 +79,62 @@ class GetBandwidthSourceQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="endTime")
-    def end_time(self) -> Optional[_builtins.str]:
+    def end_time(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
         """
         return pulumi.get(self, "end_time")
 
     @end_time.setter
-    def end_time(self, value: Optional[_builtins.str]):
+    def end_time(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "end_time", value)
 
     @_builtins.property
     @pulumi.getter
-    def resource(self) -> Optional[_builtins.str]:
+    def resource(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Service ID to query. When multiple service ids are provided, they are ORed together
         """
         return pulumi.get(self, "resource")
 
     @resource.setter
-    def resource(self, value: Optional[_builtins.str]):
+    def resource(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "resource", value)
 
     @_builtins.property
     @pulumi.getter
-    def service(self) -> Optional[_builtins.str]:
+    def service(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         This parameter is deprecated. Please use `resource` instead
         """
         return pulumi.get(self, "service")
 
     @service.setter
-    def service(self, value: Optional[_builtins.str]):
+    def service(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "service", value)
 
     @_builtins.property
     @pulumi.getter(name="startTime")
-    def start_time(self) -> Optional[_builtins.str]:
+    def start_time(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
         """
         return pulumi.get(self, "start_time")
 
     @start_time.setter
-    def start_time(self, value: Optional[_builtins.str]):
+    def start_time(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "start_time", value)
 
 
@@ -142,23 +142,23 @@ class ListActiveConnectionsQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    end_time: NotRequired[_builtins.str]
+    end_time: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
     """
-    resolution_seconds: NotRequired[_builtins.float]
+    resolution_seconds: NotRequired[pulumi.Input[Optional[_builtins.float]]]
     """
     The resolution of the returned data
     """
-    resource: NotRequired[_builtins.str]
+    resource: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Resource ID to query. When multiple resource query params are provided, they are ORed together. Resources Postgres ids or Redis ids
     """
-    start_time: NotRequired[_builtins.str]
+    start_time: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
     """
@@ -166,19 +166,19 @@ class ListActiveConnectionsQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListActiveConnectionsQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 end_time: Optional[_builtins.str] = None,
-                 resolution_seconds: Optional[_builtins.float] = None,
-                 resource: Optional[_builtins.str] = None,
-                 start_time: Optional[_builtins.str] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 end_time: pulumi.Input[Optional[_builtins.str]] = None,
+                 resolution_seconds: pulumi.Input[Optional[_builtins.float]] = None,
+                 resource: pulumi.Input[Optional[_builtins.str]] = None,
+                 start_time: pulumi.Input[Optional[_builtins.str]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str end_time: Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
-        :param _builtins.float resolution_seconds: The resolution of the returned data
-        :param _builtins.str resource: Resource ID to query. When multiple resource query params are provided, they are ORed together. Resources Postgres ids or Redis ids
-        :param _builtins.str start_time: Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] end_time: Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
+        :param pulumi.Input[_builtins.float] resolution_seconds: The resolution of the returned data
+        :param pulumi.Input[_builtins.str] resource: Resource ID to query. When multiple resource query params are provided, they are ORed together. Resources Postgres ids or Redis ids
+        :param pulumi.Input[_builtins.str] start_time: Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -195,62 +195,62 @@ class ListActiveConnectionsQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="endTime")
-    def end_time(self) -> Optional[_builtins.str]:
+    def end_time(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
         """
         return pulumi.get(self, "end_time")
 
     @end_time.setter
-    def end_time(self, value: Optional[_builtins.str]):
+    def end_time(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "end_time", value)
 
     @_builtins.property
     @pulumi.getter(name="resolutionSeconds")
-    def resolution_seconds(self) -> Optional[_builtins.float]:
+    def resolution_seconds(self) -> pulumi.Input[Optional[_builtins.float]]:
         """
         The resolution of the returned data
         """
         return pulumi.get(self, "resolution_seconds")
 
     @resolution_seconds.setter
-    def resolution_seconds(self, value: Optional[_builtins.float]):
+    def resolution_seconds(self, value: pulumi.Input[Optional[_builtins.float]]):
         pulumi.set(self, "resolution_seconds", value)
 
     @_builtins.property
     @pulumi.getter
-    def resource(self) -> Optional[_builtins.str]:
+    def resource(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Resource ID to query. When multiple resource query params are provided, they are ORed together. Resources Postgres ids or Redis ids
         """
         return pulumi.get(self, "resource")
 
     @resource.setter
-    def resource(self, value: Optional[_builtins.str]):
+    def resource(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "resource", value)
 
     @_builtins.property
     @pulumi.getter(name="startTime")
-    def start_time(self) -> Optional[_builtins.str]:
+    def start_time(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
         """
         return pulumi.get(self, "start_time")
 
     @start_time.setter
-    def start_time(self, value: Optional[_builtins.str]):
+    def start_time(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "start_time", value)
 
 
@@ -258,23 +258,23 @@ class ListReplicationLagQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    end_time: NotRequired[_builtins.str]
+    end_time: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
     """
-    resolution_seconds: NotRequired[_builtins.float]
+    resolution_seconds: NotRequired[pulumi.Input[Optional[_builtins.float]]]
     """
     The resolution of the returned data
     """
-    resource: NotRequired[_builtins.str]
+    resource: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Postgres ID to query. When multiple resource query params are provided, they are ORed together
     """
-    start_time: NotRequired[_builtins.str]
+    start_time: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
     """
@@ -282,19 +282,19 @@ class ListReplicationLagQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListReplicationLagQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 end_time: Optional[_builtins.str] = None,
-                 resolution_seconds: Optional[_builtins.float] = None,
-                 resource: Optional[_builtins.str] = None,
-                 start_time: Optional[_builtins.str] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 end_time: pulumi.Input[Optional[_builtins.str]] = None,
+                 resolution_seconds: pulumi.Input[Optional[_builtins.float]] = None,
+                 resource: pulumi.Input[Optional[_builtins.str]] = None,
+                 start_time: pulumi.Input[Optional[_builtins.str]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str end_time: Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
-        :param _builtins.float resolution_seconds: The resolution of the returned data
-        :param _builtins.str resource: Postgres ID to query. When multiple resource query params are provided, they are ORed together
-        :param _builtins.str start_time: Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] end_time: Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
+        :param pulumi.Input[_builtins.float] resolution_seconds: The resolution of the returned data
+        :param pulumi.Input[_builtins.str] resource: Postgres ID to query. When multiple resource query params are provided, they are ORed together
+        :param pulumi.Input[_builtins.str] start_time: Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -311,62 +311,62 @@ class ListReplicationLagQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="endTime")
-    def end_time(self) -> Optional[_builtins.str]:
+    def end_time(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Epoch/Unix timestamp of end of time range to return. Defaults to `now()`.
         """
         return pulumi.get(self, "end_time")
 
     @end_time.setter
-    def end_time(self, value: Optional[_builtins.str]):
+    def end_time(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "end_time", value)
 
     @_builtins.property
     @pulumi.getter(name="resolutionSeconds")
-    def resolution_seconds(self) -> Optional[_builtins.float]:
+    def resolution_seconds(self) -> pulumi.Input[Optional[_builtins.float]]:
         """
         The resolution of the returned data
         """
         return pulumi.get(self, "resolution_seconds")
 
     @resolution_seconds.setter
-    def resolution_seconds(self, value: Optional[_builtins.float]):
+    def resolution_seconds(self, value: pulumi.Input[Optional[_builtins.float]]):
         pulumi.set(self, "resolution_seconds", value)
 
     @_builtins.property
     @pulumi.getter
-    def resource(self) -> Optional[_builtins.str]:
+    def resource(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Postgres ID to query. When multiple resource query params are provided, they are ORed together
         """
         return pulumi.get(self, "resource")
 
     @resource.setter
-    def resource(self, value: Optional[_builtins.str]):
+    def resource(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "resource", value)
 
     @_builtins.property
     @pulumi.getter(name="startTime")
-    def start_time(self) -> Optional[_builtins.str]:
+    def start_time(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Epoch/Unix timestamp of start of time range to return. Defaults to `now() - 1 hour`.
         """
         return pulumi.get(self, "start_time")
 
     @start_time.setter
-    def start_time(self, value: Optional[_builtins.str]):
+    def start_time(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "start_time", value)
 
 

@@ -59,7 +59,7 @@ def list_active_connections(query_params: Optional[Union['ListActiveConnectionsQ
 
     return AwaitableListActiveConnectionsResult(
         items=pulumi.get(__ret__, 'items'))
-def list_active_connections_output(query_params: pulumi.Input[Optional[Optional[Union['ListActiveConnectionsQueryParams', 'ListActiveConnectionsQueryParamsDict']]]] = None,
+def list_active_connections_output(query_params: pulumi.Input[Optional[Union['ListActiveConnectionsQueryParams', 'ListActiveConnectionsQueryParamsDict']]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListActiveConnectionsResult]:
     """
     Use this data source to access information about an existing resource.

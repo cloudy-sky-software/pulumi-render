@@ -64,7 +64,7 @@ def list_blueprint_syncs(blueprint_id: Optional[_builtins.str] = None,
     return AwaitableListBlueprintSyncsResult(
         items=pulumi.get(__ret__, 'items'))
 def list_blueprint_syncs_output(blueprint_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                query_params: pulumi.Input[Optional[Optional[Union['ListBlueprintSyncsQueryParams', 'ListBlueprintSyncsQueryParamsDict']]]] = None,
+                                query_params: pulumi.Input[Optional[Union['ListBlueprintSyncsQueryParams', 'ListBlueprintSyncsQueryParamsDict']]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListBlueprintSyncsResult]:
     """
     Use this data source to access information about an existing resource.

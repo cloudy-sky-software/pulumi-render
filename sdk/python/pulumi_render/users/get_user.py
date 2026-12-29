@@ -68,7 +68,7 @@ def get_user(query_params: Optional[Union['GetUserQueryParams', 'GetUserQueryPar
     return AwaitableGetUserResult(
         email=pulumi.get(__ret__, 'email'),
         name=pulumi.get(__ret__, 'name'))
-def get_user_output(query_params: pulumi.Input[Optional[Optional[Union['GetUserQueryParams', 'GetUserQueryParamsDict']]]] = None,
+def get_user_output(query_params: pulumi.Input[Optional[Union['GetUserQueryParams', 'GetUserQueryParamsDict']]] = None,
                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetUserResult]:
     """
     Use this data source to access information about an existing resource.

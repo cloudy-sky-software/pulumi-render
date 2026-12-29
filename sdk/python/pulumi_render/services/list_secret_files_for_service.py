@@ -62,7 +62,7 @@ def list_secret_files_for_service(query_params: Optional[Union['ListSecretFilesF
 
     return AwaitableListSecretFilesForServiceResult(
         items=pulumi.get(__ret__, 'items'))
-def list_secret_files_for_service_output(query_params: pulumi.Input[Optional[Optional[Union['ListSecretFilesForServiceQueryParams', 'ListSecretFilesForServiceQueryParamsDict']]]] = None,
+def list_secret_files_for_service_output(query_params: pulumi.Input[Optional[Union['ListSecretFilesForServiceQueryParams', 'ListSecretFilesForServiceQueryParamsDict']]] = None,
                                          service_id: pulumi.Input[Optional[_builtins.str]] = None,
                                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListSecretFilesForServiceResult]:
     """

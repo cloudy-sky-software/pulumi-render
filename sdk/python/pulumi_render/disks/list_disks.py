@@ -59,7 +59,7 @@ def list_disks(query_params: Optional[Union['ListDisksQueryParams', 'ListDisksQu
 
     return AwaitableListDisksResult(
         items=pulumi.get(__ret__, 'items'))
-def list_disks_output(query_params: pulumi.Input[Optional[Optional[Union['ListDisksQueryParams', 'ListDisksQueryParamsDict']]]] = None,
+def list_disks_output(query_params: pulumi.Input[Optional[Union['ListDisksQueryParams', 'ListDisksQueryParamsDict']]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListDisksResult]:
     """
     Use this data source to access information about an existing resource.

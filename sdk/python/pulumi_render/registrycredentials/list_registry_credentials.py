@@ -60,7 +60,7 @@ def list_registry_credentials(query_params: Optional[Union['ListRegistryCredenti
 
     return AwaitableListRegistryCredentialsResult(
         items=pulumi.get(__ret__, 'items'))
-def list_registry_credentials_output(query_params: pulumi.Input[Optional[Optional[Union['ListRegistryCredentialsQueryParams', 'ListRegistryCredentialsQueryParamsDict']]]] = None,
+def list_registry_credentials_output(query_params: pulumi.Input[Optional[Union['ListRegistryCredentialsQueryParams', 'ListRegistryCredentialsQueryParamsDict']]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListRegistryCredentialsResult]:
     """
     Use this data source to access information about an existing resource.

@@ -60,7 +60,7 @@ def list_webhooks(query_params: Optional[Union['ListWebhooksQueryParams', 'ListW
 
     return AwaitableListWebhooksResult(
         items=pulumi.get(__ret__, 'items'))
-def list_webhooks_output(query_params: pulumi.Input[Optional[Optional[Union['ListWebhooksQueryParams', 'ListWebhooksQueryParamsDict']]]] = None,
+def list_webhooks_output(query_params: pulumi.Input[Optional[Union['ListWebhooksQueryParams', 'ListWebhooksQueryParamsDict']]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListWebhooksResult]:
     """
     Use this data source to access information about an existing resource.

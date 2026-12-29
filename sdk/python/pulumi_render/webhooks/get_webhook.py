@@ -115,7 +115,7 @@ def get_webhook(query_params: Optional[Union['GetWebhookQueryParams', 'GetWebhoo
         name=pulumi.get(__ret__, 'name'),
         secret=pulumi.get(__ret__, 'secret'),
         url=pulumi.get(__ret__, 'url'))
-def get_webhook_output(query_params: pulumi.Input[Optional[Optional[Union['GetWebhookQueryParams', 'GetWebhookQueryParamsDict']]]] = None,
+def get_webhook_output(query_params: pulumi.Input[Optional[Union['GetWebhookQueryParams', 'GetWebhookQueryParamsDict']]] = None,
                        webhook_id: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWebhookResult]:
     """

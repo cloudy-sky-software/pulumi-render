@@ -150,7 +150,7 @@ def get_deploy(deploy_id: Optional[_builtins.str] = None,
         trigger=pulumi.get(__ret__, 'trigger'),
         updated_at=pulumi.get(__ret__, 'updated_at'))
 def get_deploy_output(deploy_id: pulumi.Input[Optional[_builtins.str]] = None,
-                      query_params: pulumi.Input[Optional[Optional[Union['GetDeployQueryParams', 'GetDeployQueryParamsDict']]]] = None,
+                      query_params: pulumi.Input[Optional[Union['GetDeployQueryParams', 'GetDeployQueryParamsDict']]] = None,
                       service_id: pulumi.Input[Optional[_builtins.str]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDeployResult]:
     """

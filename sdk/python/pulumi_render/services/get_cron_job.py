@@ -256,7 +256,7 @@ def get_cron_job(query_params: Optional[Union['GetCronJobQueryParams', 'GetCronJ
         suspenders=pulumi.get(__ret__, 'suspenders'),
         type=pulumi.get(__ret__, 'type'),
         updated_at=pulumi.get(__ret__, 'updated_at'))
-def get_cron_job_output(query_params: pulumi.Input[Optional[Optional[Union['GetCronJobQueryParams', 'GetCronJobQueryParamsDict']]]] = None,
+def get_cron_job_output(query_params: pulumi.Input[Optional[Union['GetCronJobQueryParams', 'GetCronJobQueryParamsDict']]] = None,
                         service_id: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCronJobResult]:
     """

@@ -92,7 +92,7 @@ def get_redis_connection_info(query_params: Optional[Union['GetRedisConnectionIn
         external_connection_string=pulumi.get(__ret__, 'external_connection_string'),
         internal_connection_string=pulumi.get(__ret__, 'internal_connection_string'),
         redis_cli_command=pulumi.get(__ret__, 'redis_cli_command'))
-def get_redis_connection_info_output(query_params: pulumi.Input[Optional[Optional[Union['GetRedisConnectionInfoQueryParams', 'GetRedisConnectionInfoQueryParamsDict']]]] = None,
+def get_redis_connection_info_output(query_params: pulumi.Input[Optional[Union['GetRedisConnectionInfoQueryParams', 'GetRedisConnectionInfoQueryParamsDict']]] = None,
                                      redis_id: pulumi.Input[Optional[_builtins.str]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRedisConnectionInfoResult]:
     """

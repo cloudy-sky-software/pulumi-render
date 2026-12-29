@@ -63,7 +63,7 @@ def list_deploys(query_params: Optional[Union['ListDeploysQueryParams', 'ListDep
 
     return AwaitableListDeploysResult(
         items=pulumi.get(__ret__, 'items'))
-def list_deploys_output(query_params: pulumi.Input[Optional[Optional[Union['ListDeploysQueryParams', 'ListDeploysQueryParamsDict']]]] = None,
+def list_deploys_output(query_params: pulumi.Input[Optional[Union['ListDeploysQueryParams', 'ListDeploysQueryParamsDict']]] = None,
                         service_id: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListDeploysResult]:
     """

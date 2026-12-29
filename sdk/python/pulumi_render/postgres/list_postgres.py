@@ -60,7 +60,7 @@ def list_postgres(query_params: Optional[Union['ListPostgresQueryParams', 'ListP
 
     return AwaitableListPostgresResult(
         items=pulumi.get(__ret__, 'items'))
-def list_postgres_output(query_params: pulumi.Input[Optional[Optional[Union['ListPostgresQueryParams', 'ListPostgresQueryParamsDict']]]] = None,
+def list_postgres_output(query_params: pulumi.Input[Optional[Union['ListPostgresQueryParams', 'ListPostgresQueryParamsDict']]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListPostgresResult]:
     """
     Use this data source to access information about an existing resource.

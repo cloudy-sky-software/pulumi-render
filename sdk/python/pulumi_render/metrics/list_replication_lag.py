@@ -59,7 +59,7 @@ def list_replication_lag(query_params: Optional[Union['ListReplicationLagQueryPa
 
     return AwaitableListReplicationLagResult(
         items=pulumi.get(__ret__, 'items'))
-def list_replication_lag_output(query_params: pulumi.Input[Optional[Optional[Union['ListReplicationLagQueryParams', 'ListReplicationLagQueryParamsDict']]]] = None,
+def list_replication_lag_output(query_params: pulumi.Input[Optional[Union['ListReplicationLagQueryParams', 'ListReplicationLagQueryParamsDict']]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListReplicationLagResult]:
     """
     Use this data source to access information about an existing resource.

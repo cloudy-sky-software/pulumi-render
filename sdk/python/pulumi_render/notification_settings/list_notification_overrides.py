@@ -60,7 +60,7 @@ def list_notification_overrides(query_params: Optional[Union['ListNotificationOv
 
     return AwaitableListNotificationOverridesResult(
         items=pulumi.get(__ret__, 'items'))
-def list_notification_overrides_output(query_params: pulumi.Input[Optional[Optional[Union['ListNotificationOverridesQueryParams', 'ListNotificationOverridesQueryParamsDict']]]] = None,
+def list_notification_overrides_output(query_params: pulumi.Input[Optional[Union['ListNotificationOverridesQueryParams', 'ListNotificationOverridesQueryParamsDict']]] = None,
                                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListNotificationOverridesResult]:
     """
     Use this data source to access information about an existing resource.

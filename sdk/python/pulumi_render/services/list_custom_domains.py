@@ -63,7 +63,7 @@ def list_custom_domains(query_params: Optional[Union['ListCustomDomainsQueryPara
 
     return AwaitableListCustomDomainsResult(
         items=pulumi.get(__ret__, 'items'))
-def list_custom_domains_output(query_params: pulumi.Input[Optional[Optional[Union['ListCustomDomainsQueryParams', 'ListCustomDomainsQueryParamsDict']]]] = None,
+def list_custom_domains_output(query_params: pulumi.Input[Optional[Union['ListCustomDomainsQueryParams', 'ListCustomDomainsQueryParamsDict']]] = None,
                                service_id: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListCustomDomainsResult]:
     """

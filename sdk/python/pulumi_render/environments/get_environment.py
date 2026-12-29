@@ -148,7 +148,7 @@ def get_environment(environment_id: Optional[_builtins.str] = None,
         redis_ids=pulumi.get(__ret__, 'redis_ids'),
         service_ids=pulumi.get(__ret__, 'service_ids'))
 def get_environment_output(environment_id: pulumi.Input[Optional[_builtins.str]] = None,
-                           query_params: pulumi.Input[Optional[Optional[Union['GetEnvironmentQueryParams', 'GetEnvironmentQueryParamsDict']]]] = None,
+                           query_params: pulumi.Input[Optional[Union['GetEnvironmentQueryParams', 'GetEnvironmentQueryParamsDict']]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetEnvironmentResult]:
     """
     Use this data source to access information about an existing resource.

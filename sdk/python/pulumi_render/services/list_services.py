@@ -60,7 +60,7 @@ def list_services(query_params: Optional[Union['ListServicesQueryParams', 'ListS
 
     return AwaitableListServicesResult(
         items=pulumi.get(__ret__, 'items'))
-def list_services_output(query_params: pulumi.Input[Optional[Optional[Union['ListServicesQueryParams', 'ListServicesQueryParamsDict']]]] = None,
+def list_services_output(query_params: pulumi.Input[Optional[Union['ListServicesQueryParams', 'ListServicesQueryParamsDict']]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListServicesResult]:
     """
     Use this data source to access information about an existing resource.

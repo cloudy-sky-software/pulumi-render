@@ -60,7 +60,7 @@ def list_redis(query_params: Optional[Union['ListRedisQueryParams', 'ListRedisQu
 
     return AwaitableListRedisResult(
         items=pulumi.get(__ret__, 'items'))
-def list_redis_output(query_params: pulumi.Input[Optional[Optional[Union['ListRedisQueryParams', 'ListRedisQueryParamsDict']]]] = None,
+def list_redis_output(query_params: pulumi.Input[Optional[Union['ListRedisQueryParams', 'ListRedisQueryParamsDict']]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListRedisResult]:
     """
     Use this data source to access information about an existing resource.

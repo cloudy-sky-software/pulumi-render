@@ -62,7 +62,7 @@ def list_headers(query_params: Optional[Union['ListHeadersQueryParams', 'ListHea
 
     return AwaitableListHeadersResult(
         items=pulumi.get(__ret__, 'items'))
-def list_headers_output(query_params: pulumi.Input[Optional[Optional[Union['ListHeadersQueryParams', 'ListHeadersQueryParamsDict']]]] = None,
+def list_headers_output(query_params: pulumi.Input[Optional[Union['ListHeadersQueryParams', 'ListHeadersQueryParamsDict']]] = None,
                         service_id: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListHeadersResult]:
     """

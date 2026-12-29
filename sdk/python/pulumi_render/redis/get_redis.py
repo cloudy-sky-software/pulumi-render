@@ -212,7 +212,7 @@ def get_redis(query_params: Optional[Union['GetRedisQueryParams', 'GetRedisQuery
         status=pulumi.get(__ret__, 'status'),
         updated_at=pulumi.get(__ret__, 'updated_at'),
         version=pulumi.get(__ret__, 'version'))
-def get_redis_output(query_params: pulumi.Input[Optional[Optional[Union['GetRedisQueryParams', 'GetRedisQueryParamsDict']]]] = None,
+def get_redis_output(query_params: pulumi.Input[Optional[Union['GetRedisQueryParams', 'GetRedisQueryParamsDict']]] = None,
                      redis_id: pulumi.Input[Optional[_builtins.str]] = None,
                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRedisResult]:
     """

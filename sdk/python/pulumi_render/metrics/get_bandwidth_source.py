@@ -60,7 +60,7 @@ def get_bandwidth_source(query_params: Optional[Union['GetBandwidthSourceQueryPa
 
     return AwaitableGetBandwidthSourceResult(
         data=pulumi.get(__ret__, 'data'))
-def get_bandwidth_source_output(query_params: pulumi.Input[Optional[Optional[Union['GetBandwidthSourceQueryParams', 'GetBandwidthSourceQueryParamsDict']]]] = None,
+def get_bandwidth_source_output(query_params: pulumi.Input[Optional[Union['GetBandwidthSourceQueryParams', 'GetBandwidthSourceQueryParamsDict']]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBandwidthSourceResult]:
     """
     Use this data source to access information about an existing resource.

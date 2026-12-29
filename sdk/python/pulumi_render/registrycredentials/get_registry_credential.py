@@ -117,7 +117,7 @@ def get_registry_credential(query_params: Optional[Union['GetRegistryCredentialQ
         registry=pulumi.get(__ret__, 'registry'),
         updated_at=pulumi.get(__ret__, 'updated_at'),
         username=pulumi.get(__ret__, 'username'))
-def get_registry_credential_output(query_params: pulumi.Input[Optional[Optional[Union['GetRegistryCredentialQueryParams', 'GetRegistryCredentialQueryParamsDict']]]] = None,
+def get_registry_credential_output(query_params: pulumi.Input[Optional[Union['GetRegistryCredentialQueryParams', 'GetRegistryCredentialQueryParamsDict']]] = None,
                                    registry_credential_id: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegistryCredentialResult]:
     """

@@ -80,7 +80,7 @@ class GetRedisConnectionInfoQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -88,25 +88,25 @@ class GetRedisConnectionInfoQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetRedisConnectionInfoQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -114,7 +114,7 @@ class GetRedisQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -122,25 +122,25 @@ class GetRedisQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetRedisQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -148,47 +148,47 @@ class ListRedisQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    created_after: NotRequired[_builtins.str]
+    created_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
     """
-    created_before: NotRequired[_builtins.str]
+    created_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    environment_id: NotRequired[Sequence[_builtins.str]]
+    environment_id: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for resources that belong to an environment
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    name: NotRequired[Sequence[_builtins.str]]
+    name: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter by name
     """
-    owner_id: NotRequired[Sequence[_builtins.str]]
+    owner_id: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     The ID of the workspaces to return resources for
     """
-    region: NotRequired[Sequence['ListRedisQueryParamsRegionItem']]
+    region: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListRedisQueryParamsRegionItem']]]]]
     """
     Filter by resource region
     """
-    updated_after: NotRequired[_builtins.str]
+    updated_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
     """
-    updated_before: NotRequired[_builtins.str]
+    updated_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
     """
@@ -196,31 +196,31 @@ class ListRedisQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListRedisQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 created_after: Optional[_builtins.str] = None,
-                 created_before: Optional[_builtins.str] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 environment_id: Optional[Sequence[_builtins.str]] = None,
-                 limit: Optional[_builtins.int] = None,
-                 name: Optional[Sequence[_builtins.str]] = None,
-                 owner_id: Optional[Sequence[_builtins.str]] = None,
-                 region: Optional[Sequence['ListRedisQueryParamsRegionItem']] = None,
-                 updated_after: Optional[_builtins.str] = None,
-                 updated_before: Optional[_builtins.str] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 created_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 created_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 environment_id: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 name: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 owner_id: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 region: pulumi.Input[Optional[Sequence[pulumi.Input['ListRedisQueryParamsRegionItem']]]] = None,
+                 updated_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 updated_before: pulumi.Input[Optional[_builtins.str]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str created_after: Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str created_before: Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence[_builtins.str] environment_id: Filter for resources that belong to an environment
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence[_builtins.str] name: Filter by name
-        :param Sequence[_builtins.str] owner_id: The ID of the workspaces to return resources for
-        :param Sequence['ListRedisQueryParamsRegionItem'] region: Filter by resource region
-        :param _builtins.str updated_after: Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str updated_before: Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] created_after: Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] created_before: Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] environment_id: Filter for resources that belong to an environment
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] name: Filter by name
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] owner_id: The ID of the workspaces to return resources for
+        :param pulumi.Input[Sequence[pulumi.Input['ListRedisQueryParamsRegionItem']]] region: Filter by resource region
+        :param pulumi.Input[_builtins.str] updated_after: Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] updated_before: Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -249,134 +249,134 @@ class ListRedisQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="createdAfter")
-    def created_after(self) -> Optional[_builtins.str]:
+    def created_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_after")
 
     @created_after.setter
-    def created_after(self, value: Optional[_builtins.str]):
+    def created_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_after", value)
 
     @_builtins.property
     @pulumi.getter(name="createdBefore")
-    def created_before(self) -> Optional[_builtins.str]:
+    def created_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_before")
 
     @created_before.setter
-    def created_before(self, value: Optional[_builtins.str]):
+    def created_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter(name="environmentId")
-    def environment_id(self) -> Optional[Sequence[_builtins.str]]:
+    def environment_id(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for resources that belong to an environment
         """
         return pulumi.get(self, "environment_id")
 
     @environment_id.setter
-    def environment_id(self, value: Optional[Sequence[_builtins.str]]):
+    def environment_id(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "environment_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> Optional[Sequence[_builtins.str]]:
+    def name(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter by name
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: Optional[Sequence[_builtins.str]]):
+    def name(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter(name="ownerId")
-    def owner_id(self) -> Optional[Sequence[_builtins.str]]:
+    def owner_id(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         The ID of the workspaces to return resources for
         """
         return pulumi.get(self, "owner_id")
 
     @owner_id.setter
-    def owner_id(self, value: Optional[Sequence[_builtins.str]]):
+    def owner_id(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "owner_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def region(self) -> Optional[Sequence['ListRedisQueryParamsRegionItem']]:
+    def region(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListRedisQueryParamsRegionItem']]]]:
         """
         Filter by resource region
         """
         return pulumi.get(self, "region")
 
     @region.setter
-    def region(self, value: Optional[Sequence['ListRedisQueryParamsRegionItem']]):
+    def region(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListRedisQueryParamsRegionItem']]]]):
         pulumi.set(self, "region", value)
 
     @_builtins.property
     @pulumi.getter(name="updatedAfter")
-    def updated_after(self) -> Optional[_builtins.str]:
+    def updated_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "updated_after")
 
     @updated_after.setter
-    def updated_after(self, value: Optional[_builtins.str]):
+    def updated_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "updated_after", value)
 
     @_builtins.property
     @pulumi.getter(name="updatedBefore")
-    def updated_before(self) -> Optional[_builtins.str]:
+    def updated_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "updated_before")
 
     @updated_before.setter
-    def updated_before(self, value: Optional[_builtins.str]):
+    def updated_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "updated_before", value)
 
 

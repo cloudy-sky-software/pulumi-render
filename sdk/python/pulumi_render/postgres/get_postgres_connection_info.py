@@ -91,7 +91,7 @@ def get_postgres_connection_info(postgres_id: Optional[_builtins.str] = None,
         password=pulumi.get(__ret__, 'password'),
         psql_command=pulumi.get(__ret__, 'psql_command'))
 def get_postgres_connection_info_output(postgres_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                        query_params: pulumi.Input[Optional[Optional[Union['GetPostgresConnectionInfoQueryParams', 'GetPostgresConnectionInfoQueryParamsDict']]]] = None,
+                                        query_params: pulumi.Input[Optional[Union['GetPostgresConnectionInfoQueryParams', 'GetPostgresConnectionInfoQueryParamsDict']]] = None,
                                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPostgresConnectionInfoResult]:
     """
     Use this data source to access information about an existing resource.

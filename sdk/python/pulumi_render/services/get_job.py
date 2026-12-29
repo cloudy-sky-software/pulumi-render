@@ -136,7 +136,7 @@ def get_job(job_id: Optional[_builtins.str] = None,
         started_at=pulumi.get(__ret__, 'started_at'),
         status=pulumi.get(__ret__, 'status'))
 def get_job_output(job_id: pulumi.Input[Optional[_builtins.str]] = None,
-                   query_params: pulumi.Input[Optional[Optional[Union['GetJobQueryParams', 'GetJobQueryParamsDict']]]] = None,
+                   query_params: pulumi.Input[Optional[Union['GetJobQueryParams', 'GetJobQueryParamsDict']]] = None,
                    service_id: pulumi.Input[Optional[_builtins.str]] = None,
                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetJobResult]:
     """

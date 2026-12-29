@@ -60,7 +60,7 @@ def list_blueprints(query_params: Optional[Union['ListBlueprintsQueryParams', 'L
 
     return AwaitableListBlueprintsResult(
         items=pulumi.get(__ret__, 'items'))
-def list_blueprints_output(query_params: pulumi.Input[Optional[Optional[Union['ListBlueprintsQueryParams', 'ListBlueprintsQueryParamsDict']]]] = None,
+def list_blueprints_output(query_params: pulumi.Input[Optional[Union['ListBlueprintsQueryParams', 'ListBlueprintsQueryParamsDict']]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListBlueprintsResult]:
     """
     Use this data source to access information about an existing resource.

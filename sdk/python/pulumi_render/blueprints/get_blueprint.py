@@ -137,7 +137,7 @@ def get_blueprint(blueprint_id: Optional[_builtins.str] = None,
         resources=pulumi.get(__ret__, 'resources'),
         status=pulumi.get(__ret__, 'status'))
 def get_blueprint_output(blueprint_id: pulumi.Input[Optional[_builtins.str]] = None,
-                         query_params: pulumi.Input[Optional[Optional[Union['GetBlueprintQueryParams', 'GetBlueprintQueryParamsDict']]]] = None,
+                         query_params: pulumi.Input[Optional[Union['GetBlueprintQueryParams', 'GetBlueprintQueryParamsDict']]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBlueprintResult]:
     """
     Use this data source to access information about an existing resource.

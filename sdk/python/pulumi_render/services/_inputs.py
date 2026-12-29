@@ -2314,7 +2314,7 @@ class GetBackgroundWorkerQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2322,25 +2322,25 @@ class GetBackgroundWorkerQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetBackgroundWorkerQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2348,7 +2348,7 @@ class GetCronJobQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2356,25 +2356,25 @@ class GetCronJobQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetCronJobQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2382,7 +2382,7 @@ class GetCustomDomainQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2390,25 +2390,25 @@ class GetCustomDomainQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetCustomDomainQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2416,7 +2416,7 @@ class GetDeployQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2424,25 +2424,25 @@ class GetDeployQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetDeployQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2450,7 +2450,7 @@ class GetEnvVarQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2458,25 +2458,25 @@ class GetEnvVarQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetEnvVarQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2484,7 +2484,7 @@ class GetJobQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2492,25 +2492,25 @@ class GetJobQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetJobQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2518,7 +2518,7 @@ class GetPrivateServiceQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2526,25 +2526,25 @@ class GetPrivateServiceQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetPrivateServiceQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2552,7 +2552,7 @@ class GetSecretFileQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2560,25 +2560,25 @@ class GetSecretFileQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetSecretFileQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2586,7 +2586,7 @@ class GetStaticSiteQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2594,25 +2594,25 @@ class GetStaticSiteQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetStaticSiteQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -2620,7 +2620,7 @@ class GetWebServiceQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -2628,25 +2628,25 @@ class GetWebServiceQueryParamsDict(TypedDict):
 @pulumi.input_type
 class GetWebServiceQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -3085,35 +3085,35 @@ class ListCustomDomainsQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    created_after: NotRequired[_builtins.str]
+    created_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for custom domains created after a certain time (specified as an ISO 8601 timestamp)
     """
-    created_before: NotRequired[_builtins.str]
+    created_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for custom domains created before a certain time (specified as an ISO 8601 timestamp)
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    domain_type: NotRequired['ListCustomDomainsQueryParamsDomainType']
+    domain_type: NotRequired[pulumi.Input[Optional['ListCustomDomainsQueryParamsDomainType']]]
     """
     Filter for domain type
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    name: NotRequired[Sequence[_builtins.str]]
+    name: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for the names of custom domain
     """
-    verification_status: NotRequired['ListCustomDomainsQueryParamsVerificationStatus']
+    verification_status: NotRequired[pulumi.Input[Optional['ListCustomDomainsQueryParamsVerificationStatus']]]
     """
     Filter for domain verification status (`verified` or `unverified`)
     """
@@ -3121,25 +3121,25 @@ class ListCustomDomainsQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListCustomDomainsQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 created_after: Optional[_builtins.str] = None,
-                 created_before: Optional[_builtins.str] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 domain_type: Optional['ListCustomDomainsQueryParamsDomainType'] = None,
-                 limit: Optional[_builtins.int] = None,
-                 name: Optional[Sequence[_builtins.str]] = None,
-                 verification_status: Optional['ListCustomDomainsQueryParamsVerificationStatus'] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 created_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 created_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 domain_type: pulumi.Input[Optional['ListCustomDomainsQueryParamsDomainType']] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 name: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 verification_status: pulumi.Input[Optional['ListCustomDomainsQueryParamsVerificationStatus']] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str created_after: Filter for custom domains created after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str created_before: Filter for custom domains created before a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param 'ListCustomDomainsQueryParamsDomainType' domain_type: Filter for domain type
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence[_builtins.str] name: Filter for the names of custom domain
-        :param 'ListCustomDomainsQueryParamsVerificationStatus' verification_status: Filter for domain verification status (`verified` or `unverified`)
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] created_after: Filter for custom domains created after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] created_before: Filter for custom domains created before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input['ListCustomDomainsQueryParamsDomainType'] domain_type: Filter for domain type
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] name: Filter for the names of custom domain
+        :param pulumi.Input['ListCustomDomainsQueryParamsVerificationStatus'] verification_status: Filter for domain verification status (`verified` or `unverified`)
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -3162,98 +3162,98 @@ class ListCustomDomainsQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="createdAfter")
-    def created_after(self) -> Optional[_builtins.str]:
+    def created_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for custom domains created after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_after")
 
     @created_after.setter
-    def created_after(self, value: Optional[_builtins.str]):
+    def created_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_after", value)
 
     @_builtins.property
     @pulumi.getter(name="createdBefore")
-    def created_before(self) -> Optional[_builtins.str]:
+    def created_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for custom domains created before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_before")
 
     @created_before.setter
-    def created_before(self, value: Optional[_builtins.str]):
+    def created_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter(name="domainType")
-    def domain_type(self) -> Optional['ListCustomDomainsQueryParamsDomainType']:
+    def domain_type(self) -> pulumi.Input[Optional['ListCustomDomainsQueryParamsDomainType']]:
         """
         Filter for domain type
         """
         return pulumi.get(self, "domain_type")
 
     @domain_type.setter
-    def domain_type(self, value: Optional['ListCustomDomainsQueryParamsDomainType']):
+    def domain_type(self, value: pulumi.Input[Optional['ListCustomDomainsQueryParamsDomainType']]):
         pulumi.set(self, "domain_type", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> Optional[Sequence[_builtins.str]]:
+    def name(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for the names of custom domain
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: Optional[Sequence[_builtins.str]]):
+    def name(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter(name="verificationStatus")
-    def verification_status(self) -> Optional['ListCustomDomainsQueryParamsVerificationStatus']:
+    def verification_status(self) -> pulumi.Input[Optional['ListCustomDomainsQueryParamsVerificationStatus']]:
         """
         Filter for domain verification status (`verified` or `unverified`)
         """
         return pulumi.get(self, "verification_status")
 
     @verification_status.setter
-    def verification_status(self, value: Optional['ListCustomDomainsQueryParamsVerificationStatus']):
+    def verification_status(self, value: pulumi.Input[Optional['ListCustomDomainsQueryParamsVerificationStatus']]):
         pulumi.set(self, "verification_status", value)
 
 
@@ -3261,43 +3261,43 @@ class ListDeploysQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    created_after: NotRequired[_builtins.str]
+    created_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for deploys created after a certain time (specified as an ISO 8601 timestamp)
     """
-    created_before: NotRequired[_builtins.str]
+    created_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for deploys created before a certain time (specified as an ISO 8601 timestamp)
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    finished_after: NotRequired[_builtins.str]
+    finished_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for deploys finished after a certain time (specified as an ISO 8601 timestamp)
     """
-    finished_before: NotRequired[_builtins.str]
+    finished_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for deploys finished before a certain time (specified as an ISO 8601 timestamp)
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    status: NotRequired[Sequence['ListDeploysQueryParamsStatusItem']]
+    status: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListDeploysQueryParamsStatusItem']]]]]
     """
     Filter for deploys with the specified statuses
     """
-    updated_after: NotRequired[_builtins.str]
+    updated_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for deploys updated after a certain time (specified as an ISO 8601 timestamp)
     """
-    updated_before: NotRequired[_builtins.str]
+    updated_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for deploys updated before a certain time (specified as an ISO 8601 timestamp)
     """
@@ -3305,29 +3305,29 @@ class ListDeploysQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListDeploysQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 created_after: Optional[_builtins.str] = None,
-                 created_before: Optional[_builtins.str] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 finished_after: Optional[_builtins.str] = None,
-                 finished_before: Optional[_builtins.str] = None,
-                 limit: Optional[_builtins.int] = None,
-                 status: Optional[Sequence['ListDeploysQueryParamsStatusItem']] = None,
-                 updated_after: Optional[_builtins.str] = None,
-                 updated_before: Optional[_builtins.str] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 created_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 created_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 finished_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 finished_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 status: pulumi.Input[Optional[Sequence[pulumi.Input['ListDeploysQueryParamsStatusItem']]]] = None,
+                 updated_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 updated_before: pulumi.Input[Optional[_builtins.str]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str created_after: Filter for deploys created after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str created_before: Filter for deploys created before a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param _builtins.str finished_after: Filter for deploys finished after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str finished_before: Filter for deploys finished before a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence['ListDeploysQueryParamsStatusItem'] status: Filter for deploys with the specified statuses
-        :param _builtins.str updated_after: Filter for deploys updated after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str updated_before: Filter for deploys updated before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] created_after: Filter for deploys created after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] created_before: Filter for deploys created before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[_builtins.str] finished_after: Filter for deploys finished after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] finished_before: Filter for deploys finished before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input['ListDeploysQueryParamsStatusItem']]] status: Filter for deploys with the specified statuses
+        :param pulumi.Input[_builtins.str] updated_after: Filter for deploys updated after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] updated_before: Filter for deploys updated before a certain time (specified as an ISO 8601 timestamp)
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -3354,122 +3354,122 @@ class ListDeploysQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="createdAfter")
-    def created_after(self) -> Optional[_builtins.str]:
+    def created_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for deploys created after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_after")
 
     @created_after.setter
-    def created_after(self, value: Optional[_builtins.str]):
+    def created_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_after", value)
 
     @_builtins.property
     @pulumi.getter(name="createdBefore")
-    def created_before(self) -> Optional[_builtins.str]:
+    def created_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for deploys created before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_before")
 
     @created_before.setter
-    def created_before(self, value: Optional[_builtins.str]):
+    def created_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter(name="finishedAfter")
-    def finished_after(self) -> Optional[_builtins.str]:
+    def finished_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for deploys finished after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "finished_after")
 
     @finished_after.setter
-    def finished_after(self, value: Optional[_builtins.str]):
+    def finished_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "finished_after", value)
 
     @_builtins.property
     @pulumi.getter(name="finishedBefore")
-    def finished_before(self) -> Optional[_builtins.str]:
+    def finished_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for deploys finished before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "finished_before")
 
     @finished_before.setter
-    def finished_before(self, value: Optional[_builtins.str]):
+    def finished_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "finished_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[Sequence['ListDeploysQueryParamsStatusItem']]:
+    def status(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListDeploysQueryParamsStatusItem']]]]:
         """
         Filter for deploys with the specified statuses
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[Sequence['ListDeploysQueryParamsStatusItem']]):
+    def status(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListDeploysQueryParamsStatusItem']]]]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter(name="updatedAfter")
-    def updated_after(self) -> Optional[_builtins.str]:
+    def updated_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for deploys updated after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "updated_after")
 
     @updated_after.setter
-    def updated_after(self, value: Optional[_builtins.str]):
+    def updated_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "updated_after", value)
 
     @_builtins.property
     @pulumi.getter(name="updatedBefore")
-    def updated_before(self) -> Optional[_builtins.str]:
+    def updated_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for deploys updated before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "updated_before")
 
     @updated_before.setter
-    def updated_before(self, value: Optional[_builtins.str]):
+    def updated_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "updated_before", value)
 
 
@@ -3477,15 +3477,15 @@ class ListEnvVarsForServiceQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
@@ -3493,15 +3493,15 @@ class ListEnvVarsForServiceQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListEnvVarsForServiceQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 limit: Optional[_builtins.int] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -3514,38 +3514,38 @@ class ListEnvVarsForServiceQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
 
@@ -3553,27 +3553,27 @@ class ListHeadersQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    name: NotRequired[Sequence[_builtins.str]]
+    name: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for header names
     """
-    path: NotRequired[Sequence[_builtins.str]]
+    path: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for specific paths that headers apply to
     """
-    value: NotRequired[Sequence[_builtins.str]]
+    value: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for header values
     """
@@ -3581,21 +3581,21 @@ class ListHeadersQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListHeadersQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 limit: Optional[_builtins.int] = None,
-                 name: Optional[Sequence[_builtins.str]] = None,
-                 path: Optional[Sequence[_builtins.str]] = None,
-                 value: Optional[Sequence[_builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 name: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 path: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence[_builtins.str] name: Filter for header names
-        :param Sequence[_builtins.str] path: Filter for specific paths that headers apply to
-        :param Sequence[_builtins.str] value: Filter for header values
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] name: Filter for header names
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] path: Filter for specific paths that headers apply to
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] value: Filter for header values
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -3614,74 +3614,74 @@ class ListHeadersQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> Optional[Sequence[_builtins.str]]:
+    def name(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for header names
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: Optional[Sequence[_builtins.str]]):
+    def name(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def path(self) -> Optional[Sequence[_builtins.str]]:
+    def path(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for specific paths that headers apply to
         """
         return pulumi.get(self, "path")
 
     @path.setter
-    def path(self, value: Optional[Sequence[_builtins.str]]):
+    def path(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "path", value)
 
     @_builtins.property
     @pulumi.getter
-    def value(self) -> Optional[Sequence[_builtins.str]]:
+    def value(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for header values
         """
         return pulumi.get(self, "value")
 
     @value.setter
-    def value(self, value: Optional[Sequence[_builtins.str]]):
+    def value(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "value", value)
 
 
@@ -3689,7 +3689,7 @@ class ListInstancesQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
@@ -3697,25 +3697,25 @@ class ListInstancesQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListInstancesQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
 
@@ -3723,43 +3723,43 @@ class ListJobQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    created_after: NotRequired[_builtins.str]
+    created_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for jobs created after a certain time (specified as an ISO 8601 timestamp)
     """
-    created_before: NotRequired[_builtins.str]
+    created_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for jobs created before a certain time (specified as an ISO 8601 timestamp)
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    finished_after: NotRequired[_builtins.str]
+    finished_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for jobs finished after a certain time (specified as an ISO 8601 timestamp)
     """
-    finished_before: NotRequired[_builtins.str]
+    finished_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for jobs finished before a certain time (specified as an ISO 8601 timestamp)
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    started_after: NotRequired[_builtins.str]
+    started_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for jobs started after a certain time (specified as an ISO 8601 timestamp)
     """
-    started_before: NotRequired[_builtins.str]
+    started_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for jobs started before a certain time (specified as an ISO 8601 timestamp)
     """
-    status: NotRequired[Sequence['ListJobQueryParamsStatusItem']]
+    status: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListJobQueryParamsStatusItem']]]]]
     """
     Filter for the status of the job (`pending`, `running`, `succeeded`, `failed`, or `canceled`)
     """
@@ -3767,29 +3767,29 @@ class ListJobQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListJobQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 created_after: Optional[_builtins.str] = None,
-                 created_before: Optional[_builtins.str] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 finished_after: Optional[_builtins.str] = None,
-                 finished_before: Optional[_builtins.str] = None,
-                 limit: Optional[_builtins.int] = None,
-                 started_after: Optional[_builtins.str] = None,
-                 started_before: Optional[_builtins.str] = None,
-                 status: Optional[Sequence['ListJobQueryParamsStatusItem']] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 created_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 created_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 finished_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 finished_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 started_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 started_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 status: pulumi.Input[Optional[Sequence[pulumi.Input['ListJobQueryParamsStatusItem']]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str created_after: Filter for jobs created after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str created_before: Filter for jobs created before a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param _builtins.str finished_after: Filter for jobs finished after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str finished_before: Filter for jobs finished before a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param _builtins.str started_after: Filter for jobs started after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str started_before: Filter for jobs started before a certain time (specified as an ISO 8601 timestamp)
-        :param Sequence['ListJobQueryParamsStatusItem'] status: Filter for the status of the job (`pending`, `running`, `succeeded`, `failed`, or `canceled`)
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] created_after: Filter for jobs created after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] created_before: Filter for jobs created before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[_builtins.str] finished_after: Filter for jobs finished after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] finished_before: Filter for jobs finished before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[_builtins.str] started_after: Filter for jobs started after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] started_before: Filter for jobs started before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[Sequence[pulumi.Input['ListJobQueryParamsStatusItem']]] status: Filter for the status of the job (`pending`, `running`, `succeeded`, `failed`, or `canceled`)
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -3816,122 +3816,122 @@ class ListJobQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="createdAfter")
-    def created_after(self) -> Optional[_builtins.str]:
+    def created_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for jobs created after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_after")
 
     @created_after.setter
-    def created_after(self, value: Optional[_builtins.str]):
+    def created_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_after", value)
 
     @_builtins.property
     @pulumi.getter(name="createdBefore")
-    def created_before(self) -> Optional[_builtins.str]:
+    def created_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for jobs created before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_before")
 
     @created_before.setter
-    def created_before(self, value: Optional[_builtins.str]):
+    def created_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter(name="finishedAfter")
-    def finished_after(self) -> Optional[_builtins.str]:
+    def finished_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for jobs finished after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "finished_after")
 
     @finished_after.setter
-    def finished_after(self, value: Optional[_builtins.str]):
+    def finished_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "finished_after", value)
 
     @_builtins.property
     @pulumi.getter(name="finishedBefore")
-    def finished_before(self) -> Optional[_builtins.str]:
+    def finished_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for jobs finished before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "finished_before")
 
     @finished_before.setter
-    def finished_before(self, value: Optional[_builtins.str]):
+    def finished_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "finished_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter(name="startedAfter")
-    def started_after(self) -> Optional[_builtins.str]:
+    def started_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for jobs started after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "started_after")
 
     @started_after.setter
-    def started_after(self, value: Optional[_builtins.str]):
+    def started_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "started_after", value)
 
     @_builtins.property
     @pulumi.getter(name="startedBefore")
-    def started_before(self) -> Optional[_builtins.str]:
+    def started_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for jobs started before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "started_before")
 
     @started_before.setter
-    def started_before(self, value: Optional[_builtins.str]):
+    def started_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "started_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[Sequence['ListJobQueryParamsStatusItem']]:
+    def status(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListJobQueryParamsStatusItem']]]]:
         """
         Filter for the status of the job (`pending`, `running`, `succeeded`, `failed`, or `canceled`)
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[Sequence['ListJobQueryParamsStatusItem']]):
+    def status(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListJobQueryParamsStatusItem']]]]):
         pulumi.set(self, "status", value)
 
 
@@ -3939,27 +3939,27 @@ class ListRoutesQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    destination: NotRequired[Sequence[_builtins.str]]
+    destination: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for the destination path of the route
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    source: NotRequired[Sequence[_builtins.str]]
+    source: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for the source path of the route
     """
-    type: NotRequired[Sequence['ListRoutesQueryParamsTypeItem']]
+    type: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListRoutesQueryParamsTypeItem']]]]]
     """
     Filter for the type of route rule
     """
@@ -3967,21 +3967,21 @@ class ListRoutesQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListRoutesQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 destination: Optional[Sequence[_builtins.str]] = None,
-                 limit: Optional[_builtins.int] = None,
-                 source: Optional[Sequence[_builtins.str]] = None,
-                 type: Optional[Sequence['ListRoutesQueryParamsTypeItem']] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 destination: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 source: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 type: pulumi.Input[Optional[Sequence[pulumi.Input['ListRoutesQueryParamsTypeItem']]]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence[_builtins.str] destination: Filter for the destination path of the route
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence[_builtins.str] source: Filter for the source path of the route
-        :param Sequence['ListRoutesQueryParamsTypeItem'] type: Filter for the type of route rule
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] destination: Filter for the destination path of the route
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] source: Filter for the source path of the route
+        :param pulumi.Input[Sequence[pulumi.Input['ListRoutesQueryParamsTypeItem']]] type: Filter for the type of route rule
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -4000,74 +4000,74 @@ class ListRoutesQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter
-    def destination(self) -> Optional[Sequence[_builtins.str]]:
+    def destination(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for the destination path of the route
         """
         return pulumi.get(self, "destination")
 
     @destination.setter
-    def destination(self, value: Optional[Sequence[_builtins.str]]):
+    def destination(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "destination", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter
-    def source(self) -> Optional[Sequence[_builtins.str]]:
+    def source(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for the source path of the route
         """
         return pulumi.get(self, "source")
 
     @source.setter
-    def source(self, value: Optional[Sequence[_builtins.str]]):
+    def source(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "source", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> Optional[Sequence['ListRoutesQueryParamsTypeItem']]:
+    def type(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListRoutesQueryParamsTypeItem']]]]:
         """
         Filter for the type of route rule
         """
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: Optional[Sequence['ListRoutesQueryParamsTypeItem']]):
+    def type(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListRoutesQueryParamsTypeItem']]]]):
         pulumi.set(self, "type", value)
 
 
@@ -4075,15 +4075,15 @@ class ListSecretFilesForServiceQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
@@ -4091,15 +4091,15 @@ class ListSecretFilesForServiceQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListSecretFilesForServiceQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 limit: Optional[_builtins.int] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -4112,38 +4112,38 @@ class ListSecretFilesForServiceQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
 
@@ -4151,63 +4151,63 @@ class ListServicesQueryParamsDict(TypedDict):
     """
     Query params for the API request.
     """
-    additional_params: NotRequired[Mapping[str, _builtins.str]]
+    additional_params: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     Additional query params to send with the request that are not defined in the API spec.
     """
-    created_after: NotRequired[_builtins.str]
+    created_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
     """
-    created_before: NotRequired[_builtins.str]
+    created_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
     """
-    cursor: NotRequired[_builtins.str]
+    cursor: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    env: NotRequired[Sequence['ListServicesQueryParamsEnvItem']]
+    env: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsEnvItem']]]]]
     """
     Filter for environments (runtimes) of services (deprecated; use `runtime` instead)
     """
-    environment_id: NotRequired[Sequence[_builtins.str]]
+    environment_id: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter for resources that belong to an environment
     """
-    include_previews: NotRequired[_builtins.bool]
+    include_previews: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     Include previews in the response
     """
-    limit: NotRequired[_builtins.int]
+    limit: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
     """
-    name: NotRequired[Sequence[_builtins.str]]
+    name: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Filter by name
     """
-    owner_id: NotRequired[Sequence[_builtins.str]]
+    owner_id: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     The ID of the workspaces to return resources for
     """
-    region: NotRequired[Sequence['ListServicesQueryParamsRegionItem']]
+    region: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsRegionItem']]]]]
     """
     Filter by resource region
     """
-    suspended: NotRequired[Sequence['ListServicesQueryParamsSuspendedItem']]
+    suspended: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsSuspendedItem']]]]]
     """
     Filter resources based on whether they're suspended or not suspended
     """
-    type: NotRequired[Sequence['ListServicesQueryParamsTypeItem']]
+    type: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsTypeItem']]]]]
     """
     Filter for types of services
     """
-    updated_after: NotRequired[_builtins.str]
+    updated_after: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
     """
-    updated_before: NotRequired[_builtins.str]
+    updated_before: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
     """
@@ -4215,39 +4215,39 @@ class ListServicesQueryParamsDict(TypedDict):
 @pulumi.input_type
 class ListServicesQueryParams:
     def __init__(__self__, *,
-                 additional_params: Optional[Mapping[str, _builtins.str]] = None,
-                 created_after: Optional[_builtins.str] = None,
-                 created_before: Optional[_builtins.str] = None,
-                 cursor: Optional[_builtins.str] = None,
-                 env: Optional[Sequence['ListServicesQueryParamsEnvItem']] = None,
-                 environment_id: Optional[Sequence[_builtins.str]] = None,
-                 include_previews: Optional[_builtins.bool] = None,
-                 limit: Optional[_builtins.int] = None,
-                 name: Optional[Sequence[_builtins.str]] = None,
-                 owner_id: Optional[Sequence[_builtins.str]] = None,
-                 region: Optional[Sequence['ListServicesQueryParamsRegionItem']] = None,
-                 suspended: Optional[Sequence['ListServicesQueryParamsSuspendedItem']] = None,
-                 type: Optional[Sequence['ListServicesQueryParamsTypeItem']] = None,
-                 updated_after: Optional[_builtins.str] = None,
-                 updated_before: Optional[_builtins.str] = None):
+                 additional_params: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
+                 created_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 created_before: pulumi.Input[Optional[_builtins.str]] = None,
+                 cursor: pulumi.Input[Optional[_builtins.str]] = None,
+                 env: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsEnvItem']]]] = None,
+                 environment_id: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 include_previews: pulumi.Input[Optional[_builtins.bool]] = None,
+                 limit: pulumi.Input[Optional[_builtins.int]] = None,
+                 name: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 owner_id: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 region: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsRegionItem']]]] = None,
+                 suspended: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsSuspendedItem']]]] = None,
+                 type: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsTypeItem']]]] = None,
+                 updated_after: pulumi.Input[Optional[_builtins.str]] = None,
+                 updated_before: pulumi.Input[Optional[_builtins.str]] = None):
         """
         Query params for the API request.
 
-        :param Mapping[str, _builtins.str] additional_params: Additional query params to send with the request that are not defined in the API spec.
-        :param _builtins.str created_after: Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str created_before: Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence['ListServicesQueryParamsEnvItem'] env: Filter for environments (runtimes) of services (deprecated; use `runtime` instead)
-        :param Sequence[_builtins.str] environment_id: Filter for resources that belong to an environment
-        :param _builtins.bool include_previews: Include previews in the response
-        :param _builtins.int limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
-        :param Sequence[_builtins.str] name: Filter by name
-        :param Sequence[_builtins.str] owner_id: The ID of the workspaces to return resources for
-        :param Sequence['ListServicesQueryParamsRegionItem'] region: Filter by resource region
-        :param Sequence['ListServicesQueryParamsSuspendedItem'] suspended: Filter resources based on whether they're suspended or not suspended
-        :param Sequence['ListServicesQueryParamsTypeItem'] type: Filter for types of services
-        :param _builtins.str updated_after: Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
-        :param _builtins.str updated_before: Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] additional_params: Additional query params to send with the request that are not defined in the API spec.
+        :param pulumi.Input[_builtins.str] created_after: Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] created_before: Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] cursor: The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input['ListServicesQueryParamsEnvItem']]] env: Filter for environments (runtimes) of services (deprecated; use `runtime` instead)
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] environment_id: Filter for resources that belong to an environment
+        :param pulumi.Input[_builtins.bool] include_previews: Include previews in the response
+        :param pulumi.Input[_builtins.int] limit: The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] name: Filter by name
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] owner_id: The ID of the workspaces to return resources for
+        :param pulumi.Input[Sequence[pulumi.Input['ListServicesQueryParamsRegionItem']]] region: Filter by resource region
+        :param pulumi.Input[Sequence[pulumi.Input['ListServicesQueryParamsSuspendedItem']]] suspended: Filter resources based on whether they're suspended or not suspended
+        :param pulumi.Input[Sequence[pulumi.Input['ListServicesQueryParamsTypeItem']]] type: Filter for types of services
+        :param pulumi.Input[_builtins.str] updated_after: Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
+        :param pulumi.Input[_builtins.str] updated_before: Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
         """
         if additional_params is not None:
             pulumi.set(__self__, "additional_params", additional_params)
@@ -4286,182 +4286,182 @@ class ListServicesQueryParams:
 
     @_builtins.property
     @pulumi.getter(name="additionalParams")
-    def additional_params(self) -> Optional[Mapping[str, _builtins.str]]:
+    def additional_params(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         Additional query params to send with the request that are not defined in the API spec.
         """
         return pulumi.get(self, "additional_params")
 
     @additional_params.setter
-    def additional_params(self, value: Optional[Mapping[str, _builtins.str]]):
+    def additional_params(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "additional_params", value)
 
     @_builtins.property
     @pulumi.getter(name="createdAfter")
-    def created_after(self) -> Optional[_builtins.str]:
+    def created_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources created after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_after")
 
     @created_after.setter
-    def created_after(self, value: Optional[_builtins.str]):
+    def created_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_after", value)
 
     @_builtins.property
     @pulumi.getter(name="createdBefore")
-    def created_before(self) -> Optional[_builtins.str]:
+    def created_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources created before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "created_before")
 
     @created_before.setter
-    def created_before(self, value: Optional[_builtins.str]):
+    def created_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "created_before", value)
 
     @_builtins.property
     @pulumi.getter
-    def cursor(self) -> Optional[_builtins.str]:
+    def cursor(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The position in the result list to start from when fetching paginated results. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "cursor")
 
     @cursor.setter
-    def cursor(self, value: Optional[_builtins.str]):
+    def cursor(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "cursor", value)
 
     @_builtins.property
     @pulumi.getter
-    def env(self) -> Optional[Sequence['ListServicesQueryParamsEnvItem']]:
+    def env(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsEnvItem']]]]:
         """
         Filter for environments (runtimes) of services (deprecated; use `runtime` instead)
         """
         return pulumi.get(self, "env")
 
     @env.setter
-    def env(self, value: Optional[Sequence['ListServicesQueryParamsEnvItem']]):
+    def env(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsEnvItem']]]]):
         pulumi.set(self, "env", value)
 
     @_builtins.property
     @pulumi.getter(name="environmentId")
-    def environment_id(self) -> Optional[Sequence[_builtins.str]]:
+    def environment_id(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter for resources that belong to an environment
         """
         return pulumi.get(self, "environment_id")
 
     @environment_id.setter
-    def environment_id(self, value: Optional[Sequence[_builtins.str]]):
+    def environment_id(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "environment_id", value)
 
     @_builtins.property
     @pulumi.getter(name="includePreviews")
-    def include_previews(self) -> Optional[_builtins.bool]:
+    def include_previews(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         Include previews in the response
         """
         return pulumi.get(self, "include_previews")
 
     @include_previews.setter
-    def include_previews(self, value: Optional[_builtins.bool]):
+    def include_previews(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "include_previews", value)
 
     @_builtins.property
     @pulumi.getter
-    def limit(self) -> Optional[_builtins.int]:
+    def limit(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum number of items to return. For details, see [Pagination](https://api-docs.render.com/reference/pagination).
         """
         return pulumi.get(self, "limit")
 
     @limit.setter
-    def limit(self, value: Optional[_builtins.int]):
+    def limit(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "limit", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> Optional[Sequence[_builtins.str]]:
+    def name(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Filter by name
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: Optional[Sequence[_builtins.str]]):
+    def name(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter(name="ownerId")
-    def owner_id(self) -> Optional[Sequence[_builtins.str]]:
+    def owner_id(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         The ID of the workspaces to return resources for
         """
         return pulumi.get(self, "owner_id")
 
     @owner_id.setter
-    def owner_id(self, value: Optional[Sequence[_builtins.str]]):
+    def owner_id(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "owner_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def region(self) -> Optional[Sequence['ListServicesQueryParamsRegionItem']]:
+    def region(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsRegionItem']]]]:
         """
         Filter by resource region
         """
         return pulumi.get(self, "region")
 
     @region.setter
-    def region(self, value: Optional[Sequence['ListServicesQueryParamsRegionItem']]):
+    def region(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsRegionItem']]]]):
         pulumi.set(self, "region", value)
 
     @_builtins.property
     @pulumi.getter
-    def suspended(self) -> Optional[Sequence['ListServicesQueryParamsSuspendedItem']]:
+    def suspended(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsSuspendedItem']]]]:
         """
         Filter resources based on whether they're suspended or not suspended
         """
         return pulumi.get(self, "suspended")
 
     @suspended.setter
-    def suspended(self, value: Optional[Sequence['ListServicesQueryParamsSuspendedItem']]):
+    def suspended(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsSuspendedItem']]]]):
         pulumi.set(self, "suspended", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> Optional[Sequence['ListServicesQueryParamsTypeItem']]:
+    def type(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsTypeItem']]]]:
         """
         Filter for types of services
         """
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: Optional[Sequence['ListServicesQueryParamsTypeItem']]):
+    def type(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['ListServicesQueryParamsTypeItem']]]]):
         pulumi.set(self, "type", value)
 
     @_builtins.property
     @pulumi.getter(name="updatedAfter")
-    def updated_after(self) -> Optional[_builtins.str]:
+    def updated_after(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources updated after a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "updated_after")
 
     @updated_after.setter
-    def updated_after(self, value: Optional[_builtins.str]):
+    def updated_after(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "updated_after", value)
 
     @_builtins.property
     @pulumi.getter(name="updatedBefore")
-    def updated_before(self) -> Optional[_builtins.str]:
+    def updated_before(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Filter for resources updated before a certain time (specified as an ISO 8601 timestamp)
         """
         return pulumi.get(self, "updated_before")
 
     @updated_before.setter
-    def updated_before(self, value: Optional[_builtins.str]):
+    def updated_before(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "updated_before", value)
 
 

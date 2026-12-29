@@ -74,7 +74,7 @@ def get_secret_file(query_params: Optional[Union['GetSecretFileQueryParams', 'Ge
     return AwaitableGetSecretFileResult(
         content=pulumi.get(__ret__, 'content'),
         name=pulumi.get(__ret__, 'name'))
-def get_secret_file_output(query_params: pulumi.Input[Optional[Optional[Union['GetSecretFileQueryParams', 'GetSecretFileQueryParamsDict']]]] = None,
+def get_secret_file_output(query_params: pulumi.Input[Optional[Union['GetSecretFileQueryParams', 'GetSecretFileQueryParamsDict']]] = None,
                            secret_file_name: pulumi.Input[Optional[_builtins.str]] = None,
                            service_id: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSecretFileResult]:

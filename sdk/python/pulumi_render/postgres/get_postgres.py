@@ -295,7 +295,7 @@ def get_postgres(postgres_id: Optional[_builtins.str] = None,
         updated_at=pulumi.get(__ret__, 'updated_at'),
         version=pulumi.get(__ret__, 'version'))
 def get_postgres_output(postgres_id: pulumi.Input[Optional[_builtins.str]] = None,
-                        query_params: pulumi.Input[Optional[Optional[Union['GetPostgresQueryParams', 'GetPostgresQueryParamsDict']]]] = None,
+                        query_params: pulumi.Input[Optional[Union['GetPostgresQueryParams', 'GetPostgresQueryParamsDict']]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPostgresResult]:
     """
     Use this data source to access information about an existing resource.

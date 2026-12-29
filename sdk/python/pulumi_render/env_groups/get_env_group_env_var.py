@@ -76,7 +76,7 @@ def get_env_group_env_var(env_group_id: Optional[_builtins.str] = None,
         value=pulumi.get(__ret__, 'value'))
 def get_env_group_env_var_output(env_group_id: pulumi.Input[Optional[_builtins.str]] = None,
                                  env_var_key: pulumi.Input[Optional[_builtins.str]] = None,
-                                 query_params: pulumi.Input[Optional[Optional[Union['GetEnvGroupEnvVarQueryParams', 'GetEnvGroupEnvVarQueryParamsDict']]]] = None,
+                                 query_params: pulumi.Input[Optional[Union['GetEnvGroupEnvVarQueryParams', 'GetEnvGroupEnvVarQueryParamsDict']]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetEnvGroupEnvVarResult]:
     """
     Use this data source to access information about an existing resource.

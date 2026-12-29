@@ -256,7 +256,7 @@ def get_background_worker(query_params: Optional[Union['GetBackgroundWorkerQuery
         suspenders=pulumi.get(__ret__, 'suspenders'),
         type=pulumi.get(__ret__, 'type'),
         updated_at=pulumi.get(__ret__, 'updated_at'))
-def get_background_worker_output(query_params: pulumi.Input[Optional[Optional[Union['GetBackgroundWorkerQueryParams', 'GetBackgroundWorkerQueryParamsDict']]]] = None,
+def get_background_worker_output(query_params: pulumi.Input[Optional[Union['GetBackgroundWorkerQueryParams', 'GetBackgroundWorkerQueryParamsDict']]] = None,
                                  service_id: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackgroundWorkerResult]:
     """

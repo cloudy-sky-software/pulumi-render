@@ -256,7 +256,7 @@ def get_static_site(query_params: Optional[Union['GetStaticSiteQueryParams', 'Ge
         suspenders=pulumi.get(__ret__, 'suspenders'),
         type=pulumi.get(__ret__, 'type'),
         updated_at=pulumi.get(__ret__, 'updated_at'))
-def get_static_site_output(query_params: pulumi.Input[Optional[Optional[Union['GetStaticSiteQueryParams', 'GetStaticSiteQueryParamsDict']]]] = None,
+def get_static_site_output(query_params: pulumi.Input[Optional[Union['GetStaticSiteQueryParams', 'GetStaticSiteQueryParamsDict']]] = None,
                            service_id: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetStaticSiteResult]:
     """

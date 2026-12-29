@@ -60,7 +60,7 @@ def list_key_value(query_params: Optional[Union['ListKeyValueQueryParams', 'List
 
     return AwaitableListKeyValueResult(
         items=pulumi.get(__ret__, 'items'))
-def list_key_value_output(query_params: pulumi.Input[Optional[Optional[Union['ListKeyValueQueryParams', 'ListKeyValueQueryParamsDict']]]] = None,
+def list_key_value_output(query_params: pulumi.Input[Optional[Union['ListKeyValueQueryParams', 'ListKeyValueQueryParamsDict']]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListKeyValueResult]:
     """
     Use this data source to access information about an existing resource.

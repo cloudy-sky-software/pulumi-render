@@ -256,7 +256,7 @@ def get_web_service(query_params: Optional[Union['GetWebServiceQueryParams', 'Ge
         suspenders=pulumi.get(__ret__, 'suspenders'),
         type=pulumi.get(__ret__, 'type'),
         updated_at=pulumi.get(__ret__, 'updated_at'))
-def get_web_service_output(query_params: pulumi.Input[Optional[Optional[Union['GetWebServiceQueryParams', 'GetWebServiceQueryParamsDict']]]] = None,
+def get_web_service_output(query_params: pulumi.Input[Optional[Union['GetWebServiceQueryParams', 'GetWebServiceQueryParamsDict']]] = None,
                            service_id: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWebServiceResult]:
     """

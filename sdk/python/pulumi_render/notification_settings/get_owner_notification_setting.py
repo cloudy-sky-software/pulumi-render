@@ -103,7 +103,7 @@ def get_owner_notification_setting(owner_id: Optional[_builtins.str] = None,
         preview_notifications_enabled=pulumi.get(__ret__, 'preview_notifications_enabled'),
         slack_enabled=pulumi.get(__ret__, 'slack_enabled'))
 def get_owner_notification_setting_output(owner_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                          query_params: pulumi.Input[Optional[Optional[Union['GetOwnerNotificationSettingQueryParams', 'GetOwnerNotificationSettingQueryParamsDict']]]] = None,
+                                          query_params: pulumi.Input[Optional[Union['GetOwnerNotificationSettingQueryParams', 'GetOwnerNotificationSettingQueryParamsDict']]] = None,
                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetOwnerNotificationSettingResult]:
     """
     Use this data source to access information about an existing resource.

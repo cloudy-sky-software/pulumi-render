@@ -62,7 +62,7 @@ def list_env_vars_for_service(query_params: Optional[Union['ListEnvVarsForServic
 
     return AwaitableListEnvVarsForServiceResult(
         items=pulumi.get(__ret__, 'items'))
-def list_env_vars_for_service_output(query_params: pulumi.Input[Optional[Optional[Union['ListEnvVarsForServiceQueryParams', 'ListEnvVarsForServiceQueryParamsDict']]]] = None,
+def list_env_vars_for_service_output(query_params: pulumi.Input[Optional[Union['ListEnvVarsForServiceQueryParams', 'ListEnvVarsForServiceQueryParamsDict']]] = None,
                                      service_id: pulumi.Input[Optional[_builtins.str]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListEnvVarsForServiceResult]:
     """

@@ -137,7 +137,7 @@ def get_custom_domain(custom_domain_id_or_name: Optional[_builtins.str] = None,
         server=pulumi.get(__ret__, 'server'),
         verification_status=pulumi.get(__ret__, 'verification_status'))
 def get_custom_domain_output(custom_domain_id_or_name: pulumi.Input[Optional[_builtins.str]] = None,
-                             query_params: pulumi.Input[Optional[Optional[Union['GetCustomDomainQueryParams', 'GetCustomDomainQueryParamsDict']]]] = None,
+                             query_params: pulumi.Input[Optional[Union['GetCustomDomainQueryParams', 'GetCustomDomainQueryParamsDict']]] = None,
                              service_id: pulumi.Input[Optional[_builtins.str]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCustomDomainResult]:
     """

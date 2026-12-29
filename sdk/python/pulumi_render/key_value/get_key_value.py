@@ -213,7 +213,7 @@ def get_key_value(key_value_id: Optional[_builtins.str] = None,
         updated_at=pulumi.get(__ret__, 'updated_at'),
         version=pulumi.get(__ret__, 'version'))
 def get_key_value_output(key_value_id: pulumi.Input[Optional[_builtins.str]] = None,
-                         query_params: pulumi.Input[Optional[Optional[Union['GetKeyValueQueryParams', 'GetKeyValueQueryParamsDict']]]] = None,
+                         query_params: pulumi.Input[Optional[Union['GetKeyValueQueryParams', 'GetKeyValueQueryParamsDict']]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKeyValueResult]:
     """
     Use this data source to access information about an existing resource.

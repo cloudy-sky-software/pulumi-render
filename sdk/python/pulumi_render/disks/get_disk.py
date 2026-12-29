@@ -122,7 +122,7 @@ def get_disk(disk_id: Optional[_builtins.str] = None,
         size_gb=pulumi.get(__ret__, 'size_gb'),
         updated_at=pulumi.get(__ret__, 'updated_at'))
 def get_disk_output(disk_id: pulumi.Input[Optional[_builtins.str]] = None,
-                    query_params: pulumi.Input[Optional[Optional[Union['GetDiskQueryParams', 'GetDiskQueryParamsDict']]]] = None,
+                    query_params: pulumi.Input[Optional[Union['GetDiskQueryParams', 'GetDiskQueryParamsDict']]] = None,
                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDiskResult]:
     """
     Use this data source to access information about an existing resource.

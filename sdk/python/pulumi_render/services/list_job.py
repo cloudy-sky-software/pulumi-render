@@ -63,7 +63,7 @@ def list_job(query_params: Optional[Union['ListJobQueryParams', 'ListJobQueryPar
 
     return AwaitableListJobResult(
         items=pulumi.get(__ret__, 'items'))
-def list_job_output(query_params: pulumi.Input[Optional[Optional[Union['ListJobQueryParams', 'ListJobQueryParamsDict']]]] = None,
+def list_job_output(query_params: pulumi.Input[Optional[Union['ListJobQueryParams', 'ListJobQueryParamsDict']]] = None,
                     service_id: pulumi.Input[Optional[_builtins.str]] = None,
                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListJobResult]:
     """

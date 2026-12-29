@@ -63,7 +63,7 @@ def list_routes(query_params: Optional[Union['ListRoutesQueryParams', 'ListRoute
 
     return AwaitableListRoutesResult(
         items=pulumi.get(__ret__, 'items'))
-def list_routes_output(query_params: pulumi.Input[Optional[Optional[Union['ListRoutesQueryParams', 'ListRoutesQueryParamsDict']]]] = None,
+def list_routes_output(query_params: pulumi.Input[Optional[Union['ListRoutesQueryParams', 'ListRoutesQueryParamsDict']]] = None,
                        service_id: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListRoutesResult]:
     """

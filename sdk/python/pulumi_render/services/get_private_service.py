@@ -256,7 +256,7 @@ def get_private_service(query_params: Optional[Union['GetPrivateServiceQueryPara
         suspenders=pulumi.get(__ret__, 'suspenders'),
         type=pulumi.get(__ret__, 'type'),
         updated_at=pulumi.get(__ret__, 'updated_at'))
-def get_private_service_output(query_params: pulumi.Input[Optional[Optional[Union['GetPrivateServiceQueryParams', 'GetPrivateServiceQueryParamsDict']]]] = None,
+def get_private_service_output(query_params: pulumi.Input[Optional[Union['GetPrivateServiceQueryParams', 'GetPrivateServiceQueryParamsDict']]] = None,
                                service_id: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPrivateServiceResult]:
     """

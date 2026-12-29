@@ -75,7 +75,7 @@ def get_env_var(env_var_key: Optional[_builtins.str] = None,
         key=pulumi.get(__ret__, 'key'),
         value=pulumi.get(__ret__, 'value'))
 def get_env_var_output(env_var_key: pulumi.Input[Optional[_builtins.str]] = None,
-                       query_params: pulumi.Input[Optional[Optional[Union['GetEnvVarQueryParams', 'GetEnvVarQueryParamsDict']]]] = None,
+                       query_params: pulumi.Input[Optional[Union['GetEnvVarQueryParams', 'GetEnvVarQueryParamsDict']]] = None,
                        service_id: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetEnvVarResult]:
     """

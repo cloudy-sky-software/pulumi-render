@@ -60,7 +60,7 @@ def list_env_groups(query_params: Optional[Union['ListEnvGroupsQueryParams', 'Li
 
     return AwaitableListEnvGroupsResult(
         items=pulumi.get(__ret__, 'items'))
-def list_env_groups_output(query_params: pulumi.Input[Optional[Optional[Union['ListEnvGroupsQueryParams', 'ListEnvGroupsQueryParamsDict']]]] = None,
+def list_env_groups_output(query_params: pulumi.Input[Optional[Union['ListEnvGroupsQueryParams', 'ListEnvGroupsQueryParamsDict']]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListEnvGroupsResult]:
     """
     Use this data source to access information about an existing resource.

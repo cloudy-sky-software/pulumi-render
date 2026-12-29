@@ -60,7 +60,7 @@ def list_owners(query_params: Optional[Union['ListOwnersQueryParams', 'ListOwner
 
     return AwaitableListOwnersResult(
         items=pulumi.get(__ret__, 'items'))
-def list_owners_output(query_params: pulumi.Input[Optional[Optional[Union['ListOwnersQueryParams', 'ListOwnersQueryParamsDict']]]] = None,
+def list_owners_output(query_params: pulumi.Input[Optional[Union['ListOwnersQueryParams', 'ListOwnersQueryParamsDict']]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListOwnersResult]:
     """
     Use this data source to access information about an existing resource.

@@ -18,3 +18,5 @@ sdk/python/venv
 **/dist
 
 go.work.sum
+
+reports/

@@ -87,6 +87,13 @@ jobs:
       - name: Generate schema and build SDKs
         run: make gen generate_schema build
 
+      - name: Upload pulschema conversion report
+        uses: actions/upload-artifact@v7
+        with:
+          path: reports
+          retention-days: 7
+          overwrite: true
+
       - name: Check worktree clean
         run: |
           git update-index -q --refresh

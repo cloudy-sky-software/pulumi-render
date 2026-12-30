@@ -84,10 +84,10 @@ github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJ
 github.com/clipperhouse/uax29/v2 v2.7.0/go.mod h1:EFJ2TJMRUaplDxHKj1qAEhCtQPW2tJSwu5BF98AuoVM=
 github.com/cloudflare/circl v1.6.5 h1:O64F26HEqNhznd/hrC5KZXVKYuKM2rx4deZDTc4ihQA=
 github.com/cloudflare/circl v1.6.5/go.mod h1:h5LNyxAc5nTue9DS5jT+48en2PSDYt3zdGnz5OstK6c=
-github.com/cloudy-sky-software/pulschema v0.0.0-20261229023541-d2c06dc9c9d3 h1:r3Ez18hkiqIF8o97MfxRtVpG64doApK5clntVXylHqM=
-github.com/cloudy-sky-software/pulschema v0.0.0-20261229023541-d2c06dc9c9d3/go.mod h1:ExoxUMYG1ZfMhltVMd5K2UQNctnkWghI7AWE1UINsvs=
-github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261229153646-b9551cc9c4c8 h1:Yk7y4G04qagqsqZofkG7sFjZtMcatJVOUDfD8Gg8iv8=
-github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261229153646-b9551cc9c4c8/go.mod h1:4/i2cxfsRzFGZWCyO/MFoH+s5VQ/Rt+Q0+yEMr75R3c=
+github.com/cloudy-sky-software/pulschema v0.0.0-20261229192358-4939ba8d68c6 h1:0KgyPUf88/ktw5ugR7h2wDRHo+ZrAGqrfz0mOScCYAk=
+github.com/cloudy-sky-software/pulschema v0.0.0-20261229192358-4939ba8d68c6/go.mod h1:0gLNjLmuMPR8QVHfFYEsn4mE0X7SB9NUqzbi0aPajWs=
+github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261230002000-28644f5057e7 h1:o7bo44POtcrmVdBabJ8nfNPjZDcX55IkxPRJpzyuxuU=
+github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261230002000-28644f5057e7/go.mod h1:3TX/fsmNoYdjhz6rSDqb2cJnUZ5mvXMhZpwXlmqe9F4=
 github.com/cpuguy83/go-md2man/v2 v2.0.6/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
 github.com/danieljoos/wincred v1.2.3 h1:v7dZC2x32Ut3nEfRH+vhoZGvN72+dQ/snVXo/vMFLdQ=
 github.com/danieljoos/wincred v1.2.3/go.mod h1:6qqX0WNrS4RzPZ1tnroDzq9kY3fu1KwE7MRLQK4X0bs=

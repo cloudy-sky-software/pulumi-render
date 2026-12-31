@@ -103,3 +103,17 @@ jobs:
               git diff
               exit 1
           fi
+
+  deploy-reports-to-gh-pages:
+    needs: assert-clean-tree
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
+    if: github.event_name == 'push'
+    # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages.
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: cloudy-sky-software/pulumi-provider-workflows/.github/workflows/publish-reports.yml@main
+    secrets: inherit

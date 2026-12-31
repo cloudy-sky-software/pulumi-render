@@ -86,8 +86,8 @@ github.com/cloudflare/circl v1.6.5 h1:O64F26HEqNhznd/hrC5KZXVKYuKM2rx4deZDTc4ihQ
 github.com/cloudflare/circl v1.6.5/go.mod h1:h5LNyxAc5nTue9DS5jT+48en2PSDYt3zdGnz5OstK6c=
 github.com/cloudy-sky-software/pulschema v0.0.0-20261230210533-bf266a0196a7 h1:bRIhSxgIYUoUEcwSizrbr4s0JzTz3n8Hs7np4myI01w=
 github.com/cloudy-sky-software/pulschema v0.0.0-20261230210533-bf266a0196a7/go.mod h1:IsG/1t4Ui8EbAXHkApb9/d5FnEYD7VGAVMQIFsolf2I=
-github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261230002000-28644f5057e7 h1:o7bo44POtcrmVdBabJ8nfNPjZDcX55IkxPRJpzyuxuU=
-github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261230002000-28644f5057e7/go.mod h1:3TX/fsmNoYdjhz6rSDqb2cJnUZ5mvXMhZpwXlmqe9F4=
+github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261231000714-7ca236fa16f5 h1:cIEjnqJg9YVdd5FU0p+9TA3LCFR+H9eHlhOPRbbC+4o=
+github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261231000714-7ca236fa16f5/go.mod h1:Gl9skMsle9dveMpzwpTViilXZQx1d1w2j2xdELCw2ns=
 github.com/cpuguy83/go-md2man/v2 v2.0.6/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
 github.com/danieljoos/wincred v1.2.3 h1:v7dZC2x32Ut3nEfRH+vhoZGvN72+dQ/snVXo/vMFLdQ=
 github.com/danieljoos/wincred v1.2.3/go.mod h1:6qqX0WNrS4RzPZ1tnroDzq9kY3fu1KwE7MRLQK4X0bs=
